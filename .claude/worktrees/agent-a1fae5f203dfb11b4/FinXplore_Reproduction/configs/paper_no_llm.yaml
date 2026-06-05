@@ -1,0 +1,69 @@
+# FinXplore Paper Experimental Configuration (No LLM)
+project_name: "FinXplore_Reproduction_Paper_No_LLM"
+
+# 1. Environment & Data 
+env:
+  start_date: "2010-01-01"
+  end_date: "2024-11-30"
+  train_start_date: "2011-01-01"
+  train_end_date: "2021-12-31"
+  test_start_date: "2022-01-01"
+  test_end_date: "2024-11-30"
+  initial_amount: 1000000
+  transaction_cost_pct: 0.0005
+  window_size: 60
+  reward_scaling: 1.0
+  include_returns_in_state: true
+  include_covariance_in_state: true
+  ppo_action_includes_kappa: true
+  include_agent_context_state: true
+  hmax: 100
+
+universe:
+  existing: ["AAPL", "MSFT", "GOOG", "AMZN", "NVDA", "JPM", "V", "PG", "UNH", "HD", "MA", "LLY", "XOM", "JNJ", "AVGO", "TSLA", "MRK", "CVX"]
+  extended: ["GLD", "USO", "SLV", "CPER", "UNG"]
+  
+# 2. Agent 1: PPO (Asset Allocation)
+agent1:
+  algo: "PPO"
+  learning_rate: 0.0003
+  n_steps: 128
+  batch_size: 64
+  gamma: 0.99
+  clip_range: 0.2
+  net_arch: [256, 256]
+  total_episodes: 500
+  
+# 3. Agent 2: DQN (Asset Discovery)
+agent2:
+  algo: "DQN"
+  learning_rate: 0.0001
+  buffer_size: 10000
+  learning_starts: 100
+  batch_size: 32
+  tau: 1.0
+  gamma: 0.99
+  train_freq: 4
+  gradient_steps: 1
+  target_update_interval: 100
+  exploration_fraction: 0.8
+  exploration_initial_eps: 1.0
+  exploration_final_eps: 0.01
+  net_arch: [256, 256]
+
+# 4. Interaction & Exploration
+interaction:
+  kappa: 0.1
+  min_window: 60
+  reward_type: "delta_sharpe"
+
+# 4.1 LLM Sentiment Modulation (DISABLED)
+llm:
+  enabled: false
+
+# 5. System & Reproducibility
+system:
+  seed: 42
+  num_workers: 1
+  device: "cpu"
+  output_dir: "results/repro_paper_no_llm"

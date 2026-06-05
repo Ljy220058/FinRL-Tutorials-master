@@ -1,0 +1,88 @@
+# FinXplore Reproduction Baseline Configuration (v1.0)
+project_name: "FinXplore_Reproduction"
+
+# 1. Environment & Data 
+env:
+  start_date: "2010-01-01"
+  end_date: "2024-11-30"
+  train_start_date: "2011-01-01"
+  train_end_date: "2021-12-31"
+  test_start_date: "2022-01-01"
+  test_end_date: "2024-11-30"
+  initial_amount: 1000000
+  transaction_cost_pct: 0.0005
+  window_size: 30  # Rolling window for Sharpe calculation
+  reward_scaling: 1.0
+  include_returns_in_state: true
+  include_covariance_in_state: true
+  ppo_action_includes_kappa: true
+  include_agent_context_state: true
+  hmax: 100
+
+universe:
+  existing: ["AAPL", "MSFT", "GOOG", "AMZN", "NVDA", "JPM", "V", "PG", "UNH", "HD", "MA", "LLY", "XOM", "JNJ", "AVGO", "TSLA", "MRK", "CVX"] # stocks_18
+  extended: ["GLD", "USO", "SLV", "CPER", "UNG"] # commodities_5
+  
+# 2. Agent 1: PPO (Asset Allocation)
+agent1:
+  algo: "PPO"
+  learning_rate: 0.005
+  n_steps: 2048
+  batch_size: 64
+  gamma: 0.99
+  ent_coef: 0.01
+  clip_range: 0.2
+  total_timesteps: 100000
+  
+# 3. Agent 2: DQN (Asset Discovery)
+agent2:
+  algo: "DQN"
+  learning_rate: 0.005
+  buffer_size: 100000
+  learning_starts: 1000
+  batch_size: 32
+  tau: 1.0
+  gamma: 0.99
+  train_freq: 4
+  gradient_steps: 1
+  target_update_interval: 1000
+  exploration_fraction: 0.1
+  exploration_initial_eps: 1.0
+  exploration_final_eps: 0.1
+  total_timesteps: 100000
+
+# 4. Interaction & Exploration (交互机制)
+interaction:
+  kappa: 0.1         # Exploration budget (fixed 10%)
+  min_window: 60     # Minimum window for reliable Sharpe calculation
+  reward_type: "delta_sharpe" # Reward for Agent 2
+
+# 4.1 LLM Sentiment Modulation
+llm:
+  enabled: true
+  provider: "deepseek"
+  model: "deepseek-chat"
+  api_base: "https://api.deepseek.com"
+  api_key_env: "DEEPSEEK_API_KEY"
+  enable_online_sentiment: true
+  policy_text_path: "c:/Users/26318/Desktop/FinRL-Tutorials-master/3-Practical/FinXplore_Reproduction/data/processed/policy_text_input.csv"
+  request_timeout_sec: 30
+  retry_count: 2
+  sleep_ms_between_calls: 80
+  sentiment_col: "llm_sentiment"
+  neutral_level: 3
+  include_sentiment_in_state: true
+  policy_sentiment_path: ""
+  modulation_levels: [0.90, 0.95, 1.00, 1.05, 1.10]
+  dqn_q_bias_beta: 0.05
+  dqn_reward_eta: 0.01
+
+# 5. System & Reproducibility
+system:
+  seed: 42
+  num_workers: 1
+  device: "cpu" # 可选 "cpu" 或 "cuda"
+  output_dir: "results/repro"
+  use_proxy: true
+  http_proxy_port: 7890
+  proxy: "http://127.0.0.1:7890"

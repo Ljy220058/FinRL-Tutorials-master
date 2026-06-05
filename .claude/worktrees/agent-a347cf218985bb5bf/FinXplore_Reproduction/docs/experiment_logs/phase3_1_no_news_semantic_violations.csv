@@ -1,0 +1,5 @@
+﻿check,violations
+no_news_mask_1_requires_has_news_0,0
+no_news_mask_1_requires_news_count_0,0
+has_news_1_requires_no_news_mask_0,0
+neutral_news_is_not_no_news,0

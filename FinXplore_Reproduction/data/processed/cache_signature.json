@@ -1,0 +1,48 @@
+{
+  "start_date": "2010-01-01",
+  "end_date": "2024-11-30",
+  "existing_tickers": [
+    "AAPL",
+    "AMZN",
+    "AVGO",
+    "CVX",
+    "GOOG",
+    "HD",
+    "JNJ",
+    "JPM",
+    "LLY",
+    "MA",
+    "MRK",
+    "MSFT",
+    "NVDA",
+    "PG",
+    "TSLA",
+    "UNH",
+    "V",
+    "XOM"
+  ],
+  "extended_tickers": [
+    "CPER",
+    "GLD",
+    "SLV",
+    "UNG",
+    "USO"
+  ],
+  "tech_indicator_list": [
+    "macd",
+    "boll_ub",
+    "boll_lb",
+    "rsi_30",
+    "cci_30",
+    "dx_30",
+    "close_30_sma",
+    "close_60_sma"
+  ],
+  "llm_enabled": true,
+  "llm_sentiment_col": "llm_sentiment",
+  "llm_policy_sentiment_path": "",
+  "llm_provider": "deepseek",
+  "llm_model": "deepseek-chat",
+  "llm_enable_online_sentiment": true,
+  "llm_policy_text_path": "c:/Users/26318/Desktop/FinRL-Tutorials-master/3-Practical/FinXplore_Reproduction/data/processed/policy_text_input.csv"
+}

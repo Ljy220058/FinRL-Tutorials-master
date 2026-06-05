@@ -1,0 +1,1494 @@
+[
+  {
+    "title": "Pre-train, Prompt, and Predict: A Systematic Survey of Prompting Methods in Natural Language Processing",
+    "authors": [
+      "Pengfei Liu",
+      "Weizhe Yuan",
+      "Jinlan Fu",
+      "Zhengbao Jiang",
+      "Hiroaki Hayashi",
+      "Graham Neubig"
+    ],
+    "year": 2022,
+    "publication_date": "2022-09-14",
+    "venue": "ACM Computing Surveys",
+    "citation_count": 3538,
+    "influential_citation_count": null,
+    "abstract": "This article surveys and organizes research works in a new paradigm in natural language processing, which we dub “prompt-based learning.” Unlike traditional supervised learning, which trains a model to take in an input x and predict an output y as P ( y|x ), prompt-based learning is based on language models that model the probability of text directly. To use these models to perform prediction tasks, the original input x is modified using a template into a textual string prompt x′ that has some unfilled slots, and then the language model is used to probabilistically fill the unfilled information to obtain a final string x̂ , from which the final output y can be derived. This framework is powerful and attractive for a number of reasons: It allows the language model to be pre-trained on massive amounts of raw text, and by defining a new prompting function the model is able to perform few-shot or even zero-shot learning, adapting to new scenarios with few or no labeled data. In this article, we introduce the basics of this promising paradigm, describe a unified set of mathematical notations that can cover a wide variety of existing work, and organize existing work along several dimensions, e.g., the choice of pre-trained language models, prompts, and tuning strategies. To make the field more accessible to interested beginners, we not only make a systematic review of existing works and a highly structured typology of prompt-based concepts but also release other resources, e.g., a website NLPedia–Pretrain including constantly updated survey and paperlist.",
+    "official_url": "https://doi.org/10.1145/3560815",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3560815",
+    "doi": "10.1145/3560815",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "influential_candidate",
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "A Survey on Knowledge Graphs: Representation, Acquisition, and Applications",
+    "authors": [
+      "Shaoxiong Ji",
+      "Shirui Pan",
+      "Erik Cambria",
+      "Pekka Marttinen",
+      "Philip S. Yu"
+    ],
+    "year": 2021,
+    "publication_date": "2021-04-26",
+    "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+    "citation_count": 2632,
+    "influential_citation_count": null,
+    "abstract": "Human knowledge provides a formal understanding of the world. Knowledge graphs that represent structural relations between entities have become an increasingly popular research direction toward cognition and human-level intelligence. In this survey, we provide a comprehensive review of the knowledge graph covering overall research topics about: 1) knowledge graph representation learning; 2) knowledge acquisition and completion; 3) temporal knowledge graph; and 4) knowledge-aware applications and summarize recent breakthroughs and perspective directions to facilitate future research. We propose a full-view categorization and new taxonomies on these topics. Knowledge graph embedding is organized from four aspects of representation space, scoring function, encoding models, and auxiliary information. For knowledge acquisition, especially knowledge graph completion, embedding methods, path inference, and logical rule reasoning are reviewed. We further explore several emerging topics, including metarelational learning, commonsense reasoning, and temporal knowledge graphs. To facilitate future research on knowledge graphs, we also provide a curated collection of data sets and open-source libraries on different tasks. In the end, we have a thorough outlook on several promising research directions.",
+    "official_url": "https://doi.org/10.1109/tnnls.2021.3070843",
+    "pdf_url": "https://arxiv.org/pdf/2002.00388",
+    "doi": "10.1109/tnnls.2021.3070843",
+    "arxiv_id": "2002.00388",
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "influential_candidate",
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "A Metaverse: Taxonomy, Components, Applications, and Open Challenges",
+    "authors": [
+      "Sangmin Park",
+      "Young‐Gab Kim"
+    ],
+    "year": 2022,
+    "publication_date": "2022-01-01",
+    "venue": "IEEE Access",
+    "citation_count": 1733,
+    "influential_citation_count": null,
+    "abstract": "Unlike previous studies on the Metaverse based on Second Life, the current Metaverse is based on the social value of Generation Z that online and offline selves are not different. With the technological development of deep learning-based high-precision recognition models and natural generation models, Metaverse is being strengthened with various factors, from mobile-based always-on access to connectivity with reality using virtual currency. The integration of enhanced social activities and neural-net methods requires a new definition of Metaverse suitable for the present, different from the previous Metaverse. This paper divides the concepts and essential techniques necessary for realizing the Metaverse into three components (i.e., hardware, software, and contents) and three approaches (i.e., user interaction, implementation, and application) rather than marketing or hardware approach to conduct a comprehensive analysis. Furthermore, we describe essential methods based on three components and techniques to Metaverse&#x2019;s representative Ready Player One, Roblox, and Facebook research in the domain of films, games, and studies. Finally, we summarize the limitations and directions for implementing the immersive Metaverse as social influences, constraints, and open challenges.",
+    "official_url": "https://doi.org/10.1109/access.2021.3140175",
+    "pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/9668973/09667507.pdf",
+    "doi": "10.1109/access.2021.3140175",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "influential_candidate",
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "Explainable Artificial Intelligence (XAI): What we know and what is left to attain Trustworthy Artificial Intelligence",
+    "authors": [
+      "Sajid Ali",
+      "Tamer Abuhmed",
+      "Shaker El–Sappagh",
+      "Khan Muhammad",
+      "José M. Alonso",
+      "Roberto Confalonieri",
+      "Riccardo Guidotti",
+      "Javier Del Ser",
+      "Natalia Díaz-Rodríguez",
+      "Francisco Herrera"
+    ],
+    "year": 2023,
+    "publication_date": "2023-04-18",
+    "venue": "Information Fusion",
+    "citation_count": 1424,
+    "influential_citation_count": null,
+    "abstract": "Artificial intelligence (AI) is currently being utilized in a wide range of sophisticated applications, but the outcomes of many AI models are challenging to comprehend and trust due to their black-box nature. Usually, it is essential to understand the reasoning behind an AI model’s decision-making. Thus, the need for eXplainable AI (XAI) methods for improving trust in AI models has arisen. XAI has become a popular research subject within the AI field in recent years. Existing survey papers have tackled the concepts of XAI, its general terms, and post-hoc explainability methods but there have not been any reviews that have looked at the assessment methods, available tools, XAI datasets, and other related aspects. Therefore, in this comprehensive study, we provide readers with an overview of the current research and trends in this rapidly emerging area with a case study example. The study starts by explaining the background of XAI, common definitions, and summarizing recently proposed techniques in XAI for supervised machine learning. The review divides XAI techniques into four axes using a hierarchical categorization system: (i) data explainability, (ii) model explainability, (iii) post-hoc explainability, and (iv) assessment of explanations. We also introduce available evaluation metrics as well as open-source packages and datasets with future research directions. Then, the significance of explainability in terms of legal demands, user viewpoints, and application orientation is outlined, termed as XAI concerns. This paper advocates for tailoring explanation content to specific user types. An examination of XAI techniques and evaluation was conducted by looking at 410 critical articles, published between January 2016 and October 2022, in reputed journals and using a wide range of research databases as a source of information. The article is aimed at XAI researchers who are interested in making their AI models more trustworthy, as well as towards researchers from other disciplines who are looking for effective XAI methods to complete tasks with confidence while communicating meaning from data.",
+    "official_url": "https://doi.org/10.1016/j.inffus.2023.101805",
+    "pdf_url": null,
+    "doi": "10.1016/j.inffus.2023.101805",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "influential_candidate",
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "A Survey on the Explainability of Supervised Machine Learning",
+    "authors": [
+      "Nadia Burkart",
+      "Marco F. Huber"
+    ],
+    "year": 2021,
+    "publication_date": "2021-01-19",
+    "venue": "Journal of Artificial Intelligence Research",
+    "citation_count": 949,
+    "influential_citation_count": null,
+    "abstract": "Predictions obtained by, e.g., artificial neural networks have a high accuracy but humans often perceive the models as black boxes. Insights about the decision making are mostly opaque for humans. Particularly understanding the decision making in highly sensitive areas such as healthcare or finance, is of paramount importance. The decision-making behind the black boxes requires it to be more transparent, accountable, and understandable for humans. This survey paper provides essential definitions, an overview of the different principles and methodologies of explainable Supervised Machine Learning (SML). We conduct a state-of-the-art survey that reviews past and recent explainable SML approaches and classifies them according to the introduced definitions. Finally, we illustrate principles by means of an explanatory case study and discuss important future directions.",
+    "official_url": "https://doi.org/10.1613/jair.1.12228",
+    "pdf_url": null,
+    "doi": "10.1613/jair.1.12228",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "influential_candidate",
+      "sota_candidate",
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "Generative artificial intelligence: a systematic review and applications",
+    "authors": [
+      "Sandeep Singh Sengar",
+      "Affan Bin Hasan",
+      "Sanjay Kumar",
+      "Fiona Carroll"
+    ],
+    "year": 2024,
+    "publication_date": "2024-08-14",
+    "venue": "Multimedia Tools and Applications",
+    "citation_count": 311,
+    "influential_citation_count": null,
+    "abstract": "Abstract In recent years, the study of artificial intelligence (AI) has undergone a paradigm shift. This has been propelled by the groundbreaking capabilities of generative models both in supervised and unsupervised learning scenarios. Generative AI has shown state-of-the-art performance in solving perplexing real-world conundrums in fields such as image translation, medical diagnostics, textual imagery fusion, natural language processing, and beyond. This paper documents the systematic review and analysis of recent advancements and techniques in Generative AI with a detailed discussion of their applications including application-specific models. Indeed, the major impact that generative AI has made to date, has been in language generation with the development of large language models, in the field of image translation and several other interdisciplinary applications of generative AI. Moreover, the primary contribution of this paper lies in its coherent synthesis of the latest advancements in these areas, seamlessly weaving together contemporary breakthroughs in the field. Particularly, how it shares an exploration of the future trajectory for generative AI. In conclusion, the paper ends with a discussion of Responsible AI principles, and the necessary ethical considerations for the sustainability and growth of these generative models.",
+    "official_url": "https://doi.org/10.1007/s11042-024-20016-1",
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11042-024-20016-1.pdf",
+    "doi": "10.1007/s11042-024-20016-1",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "recent_candidate",
+      "sota_candidate",
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "A survey on machine learning approaches for uncertainty quantification of engineering systems",
+    "authors": [
+      "Zhenzhou Lü",
+      "Pengfei Wei",
+      "Ke Feng",
+      "De‐Cheng Feng",
+      "Michael Beer"
+    ],
+    "year": 2025,
+    "publication_date": "2025-01-30",
+    "venue": "Machine learning for computational science and engineering",
+    "citation_count": 48,
+    "influential_citation_count": null,
+    "abstract": "Abstract Uncertainty quantification (UQ) is essential for understanding and mitigating the impact of pervasive uncertainties in engineering systems, playing a crucial role in modern engineering practice. As engineering products grow increasingly complex and the demand for highly accurate UQ results intensifies, the need for efficient UQ methods has become paramount. Recently, machine learning (ML) techniques, including Gaussian process regression, artificial neural networks, physics-informed neural networks, and many others, have garnered significant attention in both theoretical research and practical applications. The exceptional capability of ML methods to address highly complex problems has positioned them as leading solutions for UQ challenges. This work provides a comprehensive survey of recent advancements in ML-assisted UQ approaches, covering ML techniques for forward UQ analysis, inverse UQ analysis, fault diagnosis, resilience assessment, and management planning. The most prominent and effective ML techniques such as the physics-informed, physics-guided, physics-enhanced, physics-corrected, and physics-constrained approaches, along with advanced strategies and frameworks, are thoroughly reviewed and summarized. Additionally, this paper discusses the challenges facing the field and outlines potential directions for future research. This work serves as a valuable resource for researchers and engineers seeking an in-depth understanding of state-of-the-art ML approaches to UQ tasks of engineering systems.",
+    "official_url": "https://doi.org/10.1007/s44379-024-00011-x",
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/s44379-024-00011-x.pdf",
+    "doi": "10.1007/s44379-024-00011-x",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "recent_candidate",
+      "sota_candidate",
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "From vision to text: A comprehensive review of natural image captioning in medical diagnosis and radiology report generation",
+    "authors": [
+      "Gabriel Reale-Nosei",
+      "Elvira Amador-Domínguez",
+      "Emilio Serrano"
+    ],
+    "year": 2024,
+    "publication_date": "2024-07-08",
+    "venue": "Medical Image Analysis",
+    "citation_count": 52,
+    "influential_citation_count": null,
+    "abstract": "Natural Image Captioning (NIC) is an interdisciplinary research area that lies within the intersection of Computer Vision (CV) and Natural Language Processing (NLP). Several works have been presented on the subject, ranging from the early template-based approaches to the more recent deep learning-based methods. This paper conducts a survey in the area of NIC, especially focusing on its applications for Medical Image Captioning (MIC) and Diagnostic Captioning (DC) in the field of radiology. A review of the state-of-the-art is conducted summarizing key research works in NIC and DC to provide a wide overview on the subject. These works include existing NIC and MIC models, datasets, evaluation metrics, and previous reviews in the specialized literature. The revised work is thoroughly analyzed and discussed, highlighting the limitations of existing approaches and their potential implications in real clinical practice. Similarly, future potential research lines are outlined on the basis of the detected limitations.",
+    "official_url": "https://doi.org/10.1016/j.media.2024.103264",
+    "pdf_url": null,
+    "doi": "10.1016/j.media.2024.103264",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "recent_candidate",
+      "sota_candidate",
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "Hallucination Detection in Foundation Models for Decision-Making: A Flexible Definition and Review of the State of the Art",
+    "authors": [
+      "Neeloy Chakraborty",
+      "Melkior Ornik",
+      "Katherine Driggs-Campbell"
+    ],
+    "year": 2025,
+    "publication_date": "2025-02-11",
+    "venue": "ACM Computing Surveys",
+    "citation_count": 27,
+    "influential_citation_count": null,
+    "abstract": "Autonomous systems are soon to be ubiquitous, spanning manufacturing, agriculture, healthcare, entertainment, and other industries. Most of these systems are developed with modular sub-components for decision-making, planning, and control that may be hand-engineered or learning-based. While these approaches perform well under the situations they were specifically designed for, they can perform especially poorly in out-of-distribution scenarios that will undoubtedly arise at test-time. The rise of foundation models trained on multiple tasks with impressively large datasets has led researchers to believe that these models may provide “common sense” reasoning that existing planners are missing, bridging the gap between algorithm development and deployment. While researchers have shown promising results in deploying foundation models to decision-making tasks, these models are known to hallucinate and generate decisions that may sound reasonable but are in fact poor. We argue there is a need to step back and simultaneously design systems that can quantify the certainty of a model’s decision and detect when it may be hallucinating. In this work, we discuss the current use cases of foundation models for decision-making tasks, provide a general definition for hallucinations with examples, discuss existing approaches to hallucination detection and mitigation with a focus on decision problems, present guidelines, and explore areas for further research in this exciting field.",
+    "official_url": "https://doi.org/10.1145/3716846",
+    "pdf_url": null,
+    "doi": "10.1145/3716846",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "recent_candidate",
+      "sota_candidate",
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "Medical image analysis using deep learning algorithms",
+    "authors": [
+      "Mengfang Li",
+      "Yuanyuan Jiang",
+      "Yanzhou Zhang",
+      "Zhu Haisheng"
+    ],
+    "year": 2023,
+    "publication_date": "2023-11-07",
+    "venue": "Frontiers in Public Health",
+    "citation_count": 419,
+    "influential_citation_count": null,
+    "abstract": "In the field of medical image analysis within deep learning (DL), the importance of employing advanced DL techniques cannot be overstated. DL has achieved impressive results in various areas, making it particularly noteworthy for medical image analysis in healthcare. The integration of DL with medical image analysis enables real-time analysis of vast and intricate datasets, yielding insights that significantly enhance healthcare outcomes and operational efficiency in the industry. This extensive review of existing literature conducts a thorough examination of the most recent deep learning (DL) approaches designed to address the difficulties faced in medical healthcare, particularly focusing on the use of deep learning algorithms in medical image analysis. Falling all the investigated papers into five different categories in terms of their techniques, we have assessed them according to some critical parameters. Through a systematic categorization of state-of-the-art DL techniques, such as Convolutional Neural Networks (CNNs), Recurrent Neural Networks (RNNs), Generative Adversarial Networks (GANs), Long Short-term Memory (LSTM) models, and hybrid models, this study explores their underlying principles, advantages, limitations, methodologies, simulation environments, and datasets. Based on our results, Python was the most frequent programming language used for implementing the proposed methods in the investigated papers. Notably, the majority of the scrutinized papers were published in 2021, underscoring the contemporaneous nature of the research. Moreover, this review accentuates the forefront advancements in DL techniques and their practical applications within the realm of medical image analysis, while simultaneously addressing the challenges that hinder the widespread implementation of DL in image analysis within the medical healthcare domains. These discerned insights serve as compelling impetuses for future studies aimed at the progressive advancement of image analysis in medical healthcare research. The evaluation metrics employed across the reviewed articles encompass a broad spectrum of features, encompassing accuracy, sensitivity, specificity, F-score, robustness, computational complexity, and generalizability.",
+    "official_url": "https://doi.org/10.3389/fpubh.2023.1273253",
+    "pdf_url": "https://www.frontiersin.org/articles/10.3389/fpubh.2023.1273253/pdf?isPublishedV2=False",
+    "doi": "10.3389/fpubh.2023.1273253",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "sota_candidate",
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "EEG-based Brain-Computer Interfaces (BCIs): A Survey of Recent Studies&#13;\\n on Signal Sensing Technologies and Computational Intelligence Approaches and&#13;\\n their Applications",
+    "authors": [
+      "Xiaotong Gu",
+      "Zehong Cao",
+      "Alireza Jolfaei",
+      "Peng Xu",
+      "Dongrui Wu",
+      "Jung, T-P",
+      "Lin, C-T"
+    ],
+    "year": 2021,
+    "publication_date": "2021-01-01",
+    "venue": "UTS ePRESS (University of Technology Sydney)",
+    "citation_count": 376,
+    "influential_citation_count": null,
+    "abstract": "Brain-Computer interfaces (BCIs) enhance the capability of human brain activities to interact with the environment. Recent advancements in technology and machine learning algorithms have increased interest in electroencephalographic (EEG)-based BCI applications. EEG-based intelligent BCI systems can facilitate continuous monitoring of fluctuations in human cognitive states under monotonous tasks, which is both beneficial for people in need of healthcare support and general researchers in different domain areas. In this review, we survey the recent literature on EEG signal sensing technologies and computational intelligence approaches in BCI applications, compensating for the gaps in the systematic summary of the past five years. Specifically, we first review the current status of BCI and signal sensing technologies for collecting reliable EEG signals. Then, we demonstrate state-of-the-art computational intelligence techniques, including fuzzy models and transfer learning in machine learning and deep learning algorithms, to detect, monitor, and maintain human cognitive states and task performance in prevalent applications. Finally, we present a couple of innovative BCI-inspired healthcare applications and discuss future research directions in EEG-based BCI research.",
+    "official_url": "https://doi.org/10.1109/tcbb.2021.3052811",
+    "pdf_url": null,
+    "doi": "10.1109/tcbb.2021.3052811",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "sota_candidate",
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "A Survey of Contrastive and Counterfactual Explanation Generation Methods for Explainable Artificial Intelligence",
+    "authors": [
+      "Ilia Stepin",
+      "José M. Alonso",
+      "Alejandro Catalá",
+      "Martín Pereira-Fariña"
+    ],
+    "year": 2021,
+    "publication_date": "2021-01-01",
+    "venue": "IEEE Access",
+    "citation_count": 352,
+    "influential_citation_count": null,
+    "abstract": "A number of algorithms in the field of artificial intelligence offer poorly interpretable decisions. To disclose the reasoning behind such algorithms, their output can be explained by means of so-called evidence-based (or factual) explanations. Alternatively, contrastive and counterfactual explanations justify why the output of the algorithms is not any different and how it could be changed, respectively. It is of crucial importance to bridge the gap between theoretical approaches to contrastive and counterfactual explanation and the corresponding computational frameworks. In this work we conduct a systematic literature review which provides readers with a thorough and reproducible analysis of the interdisciplinary research field under study. We first examine theoretical foundations of contrastive and counterfactual accounts of explanation. Then, we report the state-of-the-art computational frameworks for contrastive and counterfactual explanation generation. In addition, we analyze how grounded such frameworks are on the insights from the inspected theoretical approaches. As a result, we highlight a variety of properties of the approaches under study and reveal a number of shortcomings thereof. Moreover, we define a taxonomy regarding both theoretical and practical approaches to contrastive and counterfactual explanation.",
+    "official_url": "https://doi.org/10.1109/access.2021.3051315",
+    "pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/9312710/09321372.pdf",
+    "doi": "10.1109/access.2021.3051315",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "sota_candidate",
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "From Show to Tell: A Survey on Deep Learning-Based Image Captioning",
+    "authors": [
+      "Matteo Stefanini",
+      "Marcella Cornia",
+      "Lorenzo Baraldi",
+      "Silvia Cascianelli",
+      "Giuseppe Fiameni",
+      "Rita Cucchiara"
+    ],
+    "year": 2022,
+    "publication_date": "2022-02-07",
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "citation_count": 338,
+    "influential_citation_count": null,
+    "abstract": "Connecting Vision and Language plays an essential role in Generative Intelligence. For this reason, large research efforts have been devoted to image captioning, i.e. describing images with syntactically and semantically meaningful sentences. Starting from 2015 the task has generally been addressed with pipelines composed of a visual encoder and a language model for text generation. During these years, both components have evolved considerably through the exploitation of object regions, attributes, the introduction of multi-modal connections, fully-attentive approaches, and BERT-like early-fusion strategies. However, regardless of the impressive results, research in image captioning has not reached a conclusive answer yet. This work aims at providing a comprehensive overview of image captioning approaches, from visual encoding and text generation to training strategies, datasets, and evaluation metrics. In this respect, we quantitatively compare many relevant state-of-the-art approaches to identify the most impactful technical innovations in architectures and training strategies. Moreover, many variants of the problem and its open challenges are discussed. The final goal of this work is to serve as a tool for understanding the existing literature and highlighting the future directions for a research area where Computer Vision and Natural Language Processing can find an optimal synergy.",
+    "official_url": "https://doi.org/10.1109/tpami.2022.3148210",
+    "pdf_url": "https://iris.unimore.it/bitstream/11380/1258568/4/2022_TPAMI_Survey_Captioning.pdf",
+    "doi": "10.1109/tpami.2022.3148210",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "sota_candidate",
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "Artificial intelligence for modeling and understanding extreme weather and climate events",
+    "authors": [
+      "Gustau Camps‐Valls",
+      "Miguel‐Ángel Fernández‐Torres",
+      "Kai-Hendrik Cohrs",
+      "Aaron Hohl",
+      "Andrea Castelletti",
+      "Aytaç Paçal",
+      "Claire Nicolle Robin",
+      "Francesco Martinuzzi",
+      "Ioannis Papoutsis",
+      "Ioannis Prapas",
+      "Jorge Pérez‐Aracil",
+      "Katja Weigel",
+      "Maria Gonzalez-Calabuig",
+      "Markus Reichstein",
+      "Martin Rabel",
+      "Matteo Giuliani",
+      "Miguel D. Mahecha",
+      "Oana-Iuliana Popescu",
+      "Óscar J. Pellicer-Valero",
+      "Said Ouala",
+      "Sancho Salcedo‐Sanz",
+      "Sebastian Sippel",
+      "Spyros Kondylatos",
+      "Tamara Happé",
+      "Tristan Williams"
+    ],
+    "year": 2025,
+    "publication_date": "2025-02-24",
+    "venue": "Nature Communications",
+    "citation_count": 164,
+    "influential_citation_count": null,
+    "abstract": "In recent years, artificial intelligence (AI) has deeply impacted various fields, including Earth system sciences, by improving weather forecasting, model emulation, parameter estimation, and the prediction of extreme events. The latter comes with specific challenges, such as developing accurate predictors from noisy, heterogeneous, small sample sizes and data with limited annotations. This paper reviews how AI is being used to analyze extreme climate events (like floods, droughts, wildfires, and heatwaves), highlighting the importance of creating accurate, transparent, and reliable AI models. We discuss the hurdles of dealing with limited data, integrating real-time information, and deploying understandable models, all crucial steps for gaining stakeholder trust and meeting regulatory needs. We provide an overview of how AI can help identify and explain extreme events more effectively, improving disaster response and communication. We emphasize the need for collaboration across different fields to create AI solutions that are practical, understandable, and trustworthy to enhance disaster readiness and risk reduction. Artificial Intelligence is transforming the study of extreme climate events like floods, droughts, and wildfires, helping to overcome challenges such as limited data and real-time integration. This review article highlights the need for transparent, reliable AI models to improve disaster response, risk communication and stakeholder trust.",
+    "official_url": "https://doi.org/10.1038/s41467-025-56573-8",
+    "pdf_url": "https://www.nature.com/articles/s41467-025-56573-8.pdf",
+    "doi": "10.1038/s41467-025-56573-8",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "recent_candidate",
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "Explainable Deep Reinforcement Learning: State of the Art and Challenges",
+    "authors": [
+      "George A. Vouros"
+    ],
+    "year": 2022,
+    "publication_date": "2022-03-31",
+    "venue": "ACM Computing Surveys",
+    "citation_count": 130,
+    "influential_citation_count": null,
+    "abstract": "Interpretability, explainability, and transparency are key issues to introducing artificial intelligence methods in many critical domains. This is important due to ethical concerns and trust issues strongly connected to reliability, robustness, auditability, and fairness, and has important consequences toward keeping the human in the loop in high levels of automation, especially in critical cases for decision making, where both (human and the machine) play important roles. Although the research community has given much attention to explainability of closed (or black) prediction boxes, there are tremendous needs for explainability of closed-box methods that support agents to act autonomously in the real world. Reinforcement learning methods, and especially their deep versions, are such closed-box methods. In this article, we aim to provide a review of state-of-the-art methods for explainable deep reinforcement learning methods, taking also into account the needs of human operators—that is, of those who make the actual and critical decisions in solving real-world problems. We provide a formal specification of the deep reinforcement learning explainability problems, and we identify the necessary components of a general explainable reinforcement learning framework. Based on these, we provide a comprehensive review of state-of-the-art methods, categorizing them into classes according to the paradigm they follow, the interpretable models they use, and the surface representation of explanations provided. The article concludes by identifying open questions and important challenges.",
+    "official_url": "https://doi.org/10.1145/3527448",
+    "pdf_url": "https://arxiv.org/pdf/2301.09937",
+    "doi": "10.1145/3527448",
+    "arxiv_id": "2301.09937",
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning survey",
+    "candidate_tags": [
+      "sota_candidate",
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "Explainable AI for cybersecurity automation, intelligence and trustworthiness in digital twin: Methods, taxonomy, challenges and prospects",
+    "authors": [
+      "Iqbal H. Sarker",
+      "Helge Janicke",
+      "Ahmad Mohsin",
+      "Asif Qumer Gill",
+      "Λέανδρος Μαγλαράς"
+    ],
+    "year": 2024,
+    "publication_date": "2024-05-21",
+    "venue": "ICT Express",
+    "citation_count": 136,
+    "influential_citation_count": null,
+    "abstract": "Digital twins (DTs) are an emerging digitalization technology with a huge impact on today’s innovations in both industry and research. DTs can significantly enhance our society and quality of life through the virtualization of a real-world physical system, providing greater insights about their operations and assets, as well as enhancing their resilience through real-time monitoring and proactive maintenance. DTs also pose significant security risks, as intellectual property is encoded and more accessible, as well as their continued synchronization to their physical counterparts. The rapid proliferation and dynamism of cyber threats in today’s digital environments motivate the development of automated and intelligent cyber solutions. Today’s industrial transformation relies heavily on artificial intelligence (AI), including machine learning (ML) and data-driven technologies that allow machines to perform tasks such as self-monitoring, investigation, diagnosis, future prediction, and decision-making intelligently. However, to effectively employ AI-based models in the context of cybersecurity, human-understandable explanations, and their trustworthiness, are significant factors when making decisions in real-world scenarios. This article provides an extensive study of explainable AI (XAI) based cybersecurity modeling through a taxonomy of AI and XAI methods that can assist security analysts and professionals in comprehending system functions, identifying potential threats and anomalies, and ultimately addressing them in DT environments in an intelligent manner. We discuss how these methods can play a key role in solving contemporary cybersecurity issues in various real-world applications. We conclude this paper by identifying crucial challenges and avenues for further research, as well as directions on how professionals and researchers might approach and model future-generation cybersecurity in this emerging field.",
+    "official_url": "https://doi.org/10.1016/j.icte.2024.05.007",
+    "pdf_url": null,
+    "doi": "10.1016/j.icte.2024.05.007",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning survey",
+    "candidate_tags": [
+      "recent_candidate",
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "Generative AI for synthetic data across multiple medical modalities: A systematic review of recent developments and challenges",
+    "authors": [
+      "Mahmoud Ibrahim",
+      "Yasmina Al Khalil",
+      "Sina Amirrajab",
+      "Chang Sun",
+      "Marcel Breeuwer",
+      "Josien P. W. Pluim",
+      "Bart Elen",
+      "Gökhan Ertaylan",
+      "Michel Dumontier"
+    ],
+    "year": 2025,
+    "publication_date": "2025-02-28",
+    "venue": "Computers in Biology and Medicine",
+    "citation_count": 74,
+    "influential_citation_count": null,
+    "abstract": "This paper presents a comprehensive systematic review of generative models (GANs, VAEs, DMs, and LLMs) used to synthesize various medical data types, including imaging (dermoscopic, mammographic, ultrasound, CT, MRI, and X-ray), text, time-series, and tabular data (EHR). Unlike previous narrowly focused reviews, our study encompasses a broad array of medical data modalities and explores various generative models. Our aim is to offer insights into their current and future applications in medical research, particularly in the context of synthesis applications, generation techniques, and evaluation methods, as well as providing a GitHub repository as a dynamic resource for ongoing collaboration and innovation. Our search strategy queries databases such as Scopus, PubMed, and ArXiv, focusing on recent works from January 2021 to November 2023, excluding reviews and perspectives. This period emphasizes recent advancements beyond GANs, which have been extensively covered in previous reviews. The survey also emphasizes the aspect of conditional generation, which is not focused on in similar work. Key contributions include a broad, multi-modality scope that identifies cross-modality insights and opportunities unavailable in single-modality surveys. While core generative techniques are transferable, we find that synthesis methods often lack sufficient integration of patient-specific context, clinical knowledge, and modality-specific requirements tailored to the unique characteristics of medical data. Conditional models leveraging textual conditioning and multimodal synthesis remain underexplored but offer promising directions for innovation. Our findings are structured around three themes: (1) Synthesis applications, highlighting clinically valid synthesis applications and significant gaps in using synthetic data beyond augmentation, such as for validation and evaluation; (2) Generation techniques, identifying gaps in personalization and cross-modality innovation; and (3) Evaluation methods, revealing the absence of standardized benchmarks, the need for large-scale validation, and the importance of privacy-aware, clinically relevant evaluation frameworks. These findings emphasize the need for benchmarking and comparative studies to promote openness and collaboration.",
+    "official_url": "https://doi.org/10.1016/j.compbiomed.2025.109834",
+    "pdf_url": null,
+    "doi": "10.1016/j.compbiomed.2025.109834",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "recent_candidate",
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "A Practical Tutorial on Explainable AI Techniques",
+    "authors": [
+      "Adrien Bennetot",
+      "Ivan Donadello",
+      "A. Haouari",
+      "Mauro Dragoni",
+      "Thomas Frossard",
+      "B.J. Wagner",
+      "Anna Sarranti",
+      "Silvia Tulli",
+      "Maria Trocan",
+      "Raja Chatila",
+      "Andreas Holzinger",
+      "Artur d’Avila Garcez",
+      "Natalia Díaz-Rodríguez"
+    ],
+    "year": 2024,
+    "publication_date": "2024-06-12",
+    "venue": "ACM Computing Surveys",
+    "citation_count": 79,
+    "influential_citation_count": null,
+    "abstract": "The past years have been characterized by an upsurge in opaque automatic decision support systems, such as Deep Neural Networks (DNNs). Although DNNs have great generalization and prediction abilities, it is difficult to obtain detailed explanations for their behavior. As opaque Machine Learning models are increasingly being employed to make important predictions in critical domains, there is a danger of creating and using decisions that are not justifiable or legitimate. Therefore, there is a general agreement on the importance of endowing DNNs with explainability. EXplainable Artificial Intelligence (XAI) techniques can serve to verify and certify model outputs and enhance them with desirable notions such as trustworthiness, accountability, transparency, and fairness. This guide is intended to be the go-to handbook for anyone with a computer science background aiming to obtain an intuitive insight from Machine Learning models accompanied by explanations out-of-the-box. The article aims to rectify the lack of a practical XAI guide by applying XAI techniques, in particular, day-to-day models, datasets and use-cases. In each chapter, the reader will find a description of the proposed method as well as one or several examples of use with Python notebooks. These can be easily modified to be applied to specific applications. We also explain what the prerequisites are for using each technique, what the user will learn about them, and which tasks they are aimed at.",
+    "official_url": "https://doi.org/10.1145/3670685",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3670685",
+    "doi": "10.1145/3670685",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "recent_candidate",
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "Deep learning-based software engineering: progress, challenges, and opportunities",
+    "authors": [
+      "Xiangping Chen",
+      "Xing Hu",
+      "Yuan Huang",
+      "He Jiang",
+      "Weixing Ji",
+      "Yanjie Jiang",
+      "Yanyan Jiang",
+      "Bo Liu",
+      "Hui Liu",
+      "Xiaochen Li",
+      "Xiaoli Lian",
+      "Guozhu Meng",
+      "Peng Xin",
+      "Hailong Sun",
+      "Lin Shi",
+      "Bo Wang",
+      "Chong Wang",
+      "Jiayi Wang",
+      "Tiantian Wang",
+      "Jifeng Xuan",
+      "Xin Xia",
+      "Yibiao Yang",
+      "Yixin Yang",
+      "Zhang Li",
+      "Yuming Zhou",
+      "Lu Zhang"
+    ],
+    "year": 2024,
+    "publication_date": "2024-12-24",
+    "venue": "Science China Information Sciences",
+    "citation_count": 62,
+    "influential_citation_count": null,
+    "abstract": "Abstract Researchers have recently achieved significant advances in deep learning techniques, which in turn has substantially advanced other research disciplines, such as natural language processing, image processing, speech recognition, and software engineering. Various deep learning techniques have been successfully employed to facilitate software engineering tasks, including code generation, software refactoring, and fault localization. Many studies have also been presented in top conferences and journals, demonstrating the applications of deep learning techniques in resolving various software engineering tasks. However, although several surveys have provided overall pictures of the application of deep learning techniques in software engineering, they focus more on learning techniques, that is, what kind of deep learning techniques are employed and how deep models are trained or fine-tuned for software engineering tasks. We still lack surveys explaining the advances of subareas in software engineering driven by deep learning techniques, as well as challenges and opportunities in each subarea. To this end, in this study, we present the first task-oriented survey on deep learning-based software engineering. It covers twelve major software engineering subareas significantly impacted by deep learning techniques. Such subareas spread out through the whole lifecycle of software development and maintenance, including requirements engineering, software development, testing, maintenance, and developer collaboration. As we believe that deep learning may provide an opportunity to revolutionize the whole discipline of software engineering, providing one survey covering as many subareas as possible in software engineering can help future research push forward the frontier of deep learning-based software engineering more systematically. For each of the selected subareas, we highlight the major advances achieved by applying deep learning techniques with pointers to the available datasets in such a subarea. We also discuss the challenges and opportunities concerning each of the surveyed software engineering subareas.",
+    "official_url": "https://doi.org/10.1007/s11432-023-4127-5",
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11432-023-4127-5.pdf",
+    "doi": "10.1007/s11432-023-4127-5",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "recent_candidate",
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "A Comprehensive Review of Multimodal Emotion Recognition: Techniques, Challenges, and Future Directions",
+    "authors": [
+      "You Wu",
+      "Qingwei Mi",
+      "Tianhan Gao"
+    ],
+    "year": 2025,
+    "publication_date": "2025-06-27",
+    "venue": "Biomimetics",
+    "citation_count": 48,
+    "influential_citation_count": null,
+    "abstract": "This paper presents a comprehensive review of multimodal emotion recognition (MER), a process that integrates multiple data modalities such as speech, visual, and text to identify human emotions. Grounded in biomimetics, the survey frames MER as a bio-inspired sensing paradigm that emulates the way humans seamlessly fuse multisensory cues to communicate affect, thereby transferring principles from living systems to engineered solutions. By leveraging various modalities, MER systems offer a richer and more robust analysis of emotional states compared to unimodal approaches. The review covers the general structure of MER systems, feature extraction techniques, and multimodal information fusion strategies, highlighting key advancements and milestones. Additionally, it addresses the research challenges and open issues in MER, including lightweight models, cross-corpus generalizability, and the incorporation of additional modalities. The paper concludes by discussing future directions aimed at improving the accuracy, explainability, and practicality of MER systems for real-world applications.",
+    "official_url": "https://doi.org/10.3390/biomimetics10070418",
+    "pdf_url": "https://www.mdpi.com/2313-7673/10/7/418/pdf?version=1751272357",
+    "doi": "10.3390/biomimetics10070418",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "recent_candidate",
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "Artificial Intelligence of Things: A Survey",
+    "authors": [
+      "Md Shakhrul Iman Siam",
+      "Hyunho Ahn",
+      "Li Liu",
+      "Samiul Alam",
+      "Haowei Shen",
+      "Zhichao Cao",
+      "Ness B. Shroff",
+      "Bhaskar Krishnamachari",
+      "Mani Srivastava",
+      "Mi Zhang"
+    ],
+    "year": 2024,
+    "publication_date": "2024-08-30",
+    "venue": "ACM Transactions on Sensor Networks",
+    "citation_count": 53,
+    "influential_citation_count": null,
+    "abstract": "The integration of the Internet of Things (IoT) and modern Artificial Intelligence (AI) has given rise to a new paradigm known as the Artificial Intelligence of Things (AIoT). In this survey, we provide a systematic and comprehensive review of AIoT research. We examine AIoT literature related to sensing, computing, and networking &amp; communication, which form the three key components of AIoT. In addition to advancements in these areas, we review domain-specific AIoT systems that are designed for various important application domains. We have also created an accompanying GitHub repository, where we compile the papers included in this survey: https://github.com/AIoT-MLSys-Lab/AIoT-Survey. This repository will be actively maintained and updated with new research as it becomes available. As both IoT and AI become increasingly critical to our society, we believe that AIoT is emerging as an essential research field at the intersection of IoT and modern AI. It is our hope that this survey will serve as a valuable resource for those engaged in AIoT research and act as a catalyst for future explorations to bridge gaps and drive advancements in this exciting field.",
+    "official_url": "https://doi.org/10.1145/3690639",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3690639",
+    "doi": "10.1145/3690639",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "recent_candidate",
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "A survey of transformers and large language models for ECG diagnosis: advances, challenges, and future directions",
+    "authors": [
+      "Mohammed Yusuf Ansari",
+      "Mohammed Yaqoob",
+      "Mohammed Ishaq Mohammed",
+      "Eduardo Feo Flushing",
+      "Iffa Afsa Changaai Mangalote",
+      "Sarada Prasad Dakua",
+      "Omar M. Aboumarzouk",
+      "Raffaella Righetti",
+      "Marwa Qaraqe"
+    ],
+    "year": 2025,
+    "publication_date": "2025-06-04",
+    "venue": "Artificial Intelligence Review",
+    "citation_count": 35,
+    "influential_citation_count": null,
+    "abstract": "Abstract Electrocardiograms (ECGs) are widely utilized in clinical practice as a non-invasive diagnostic tool for detecting cardiovascular diseases. Convolutional neural networks (CNNs) have been the primary choice for ECG analysis due to their capability to process raw signals. However, their localized convolutional operations limit the ability to capture long-range temporal dependencies across heartbeats, impeding a comprehensive cardiovascular assessment. To address these limitations, transformer-based frameworks have been introduced, employing self-attention mechanisms to effectively model complex temporal patterns over entire ECG sequences. Recent advancements in large language models (LLMs) have further expanded the utility of transformers by enabling multimodal integration and facilitating zero-shot diagnosis, thereby enhancing the scope of ECG-based clinical applications. Despite the increasing adoption of these methodologies, a comprehensive survey systematically examining transformer and LLM-based approaches for ECG analysis is absent from the literature. Consequently, this article surveys existing methods and proposes a novel hierarchical taxonomy based on the complexity of diagnosis, ranging from single-beat analysis to multi-beat and full-length signal evaluations. A thorough cross-category comparison is performed to highlight overarching commonalities and limitations. In light of these limitations, the paper presents a discussion of critical gaps and introduces new future directions aimed at improving ECG representation, enhancing positional encodings, refining self-attention architectures, and addressing challenges related to hallucinations and confidence measures in LLMs. The insights and guidelines presented aim to inform future research and clinical practices, enabling the next generation of intelligent ECG diagnostic systems.",
+    "official_url": "https://doi.org/10.1007/s10462-025-11259-x",
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/s10462-025-11259-x.pdf",
+    "doi": "10.1007/s10462-025-11259-x",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "recent_candidate",
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "Text Classification: How Machine Learning Is Revolutionizing Text Categorization",
+    "authors": [
+      "Hesham Allam",
+      "Lisa Makubvure",
+      "Benjamin Gyamfi",
+      "Kwadwo Nyarko Graham",
+      "Kehinde Akinwolere"
+    ],
+    "year": 2025,
+    "publication_date": "2025-02-10",
+    "venue": "Information",
+    "citation_count": 30,
+    "influential_citation_count": null,
+    "abstract": "The automated classification of texts into predefined categories has become increasingly prominent, driven by the exponential growth of digital documents and the demand for efficient organization. This paper serves as an in-depth survey of text classification and machine learning, consolidating diverse aspects of the field into a single, comprehensive resource—a rarity in the current body of literature. Few studies have achieved such breadth, and this work aims to provide a unified perspective, offering a significant contribution to researchers and the academic community. The survey examines the evolution of machine learning in text categorization (TC), highlighting its transformative advantages over manual classification, such as enhanced accuracy, reduced labor, and adaptability across domains. It delves into various TC tasks and contrasts machine learning methodologies with knowledge engineering approaches, demonstrating the strengths and flexibility of data-driven techniques. Key applications of TC are explored, alongside an analysis of critical machine learning methods, including document representation techniques and dimensionality reduction strategies. Moreover, this study evaluates a range of text categorization models, identifies persistent challenges like class imbalance and overfitting, and investigates emerging trends shaping the future of the field. It discusses essential components such as document representation, classifier construction, and performance evaluation, offering a well-rounded understanding of the current state of TC. Importantly, this paper also provides clear research directions, emphasizing areas requiring further innovation, such as hybrid methodologies, explainable AI (XAI), and scalable approaches for low-resource languages. By bridging gaps in existing knowledge and suggesting actionable paths forward, this work positions itself as a vital resource for academics and industry practitioners, fostering deeper exploration and development in text classification.",
+    "official_url": "https://doi.org/10.3390/info16020130",
+    "pdf_url": "https://www.mdpi.com/2078-2489/16/2/130/pdf?version=1739439685",
+    "doi": "10.3390/info16020130",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "recent_candidate",
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "AI augmented edge and fog computing for Internet of Health Things (IoHT)",
+    "authors": [
+      "Deepika Rajagopal",
+      "P. Subramanian"
+    ],
+    "year": 2025,
+    "publication_date": "2025-01-30",
+    "venue": "PeerJ Computer Science",
+    "citation_count": 27,
+    "influential_citation_count": null,
+    "abstract": "Patients today seek a more advanced and personalized health-care system that keeps up with the pace of modern living. Cloud computing delivers resources over the Internet and enables the deployment of an infinite number of applications to provide services to many sectors. The primary limitation of these cloud frameworks right now is their limited scalability, which results in their inability to meet needs. An edge/fog computing environment, paired with current computing techniques, is the answer to fulfill the energy efficiency and latency requirements for the real-time collection and analysis of health data. Additionally, the Internet of Things (IoT) revolution has been essential in changing contemporary healthcare systems by integrating social, economic, and technological perspectives. This requires transitioning from unadventurous healthcare systems to more adapted healthcare systems that allow patients to be identified, managed, and evaluated more easily. These techniques allow data from many sources to be integrated to effectively assess patient health status and predict potential preventive actions. A subset of the Internet of Things, the Internet of Health Things (IoHT) enables the remote exchange of data for physical processes like patient monitoring, treatment progress, observation, and consultation. Previous surveys related to healthcare mainly focused on architecture and networking, which left untouched important aspects of smart systems like optimal computing techniques such as artificial intelligence, deep learning, advanced technologies, and services that includes 5G and unified communication as a service (UCaaS). This study aims to examine future and existing fog and edge computing architectures and methods that have been augmented with artificial intelligence (AI) for use in healthcare applications, as well as defining the demands and challenges of incorporating fog and edge computing technology in IoHT, thereby helping healthcare professionals and technicians identify the relevant technologies required based on their need for developing IoHT frameworks for remote healthcare. Among the crucial elements to take into account in an IoHT framework are efficient resource management, low latency, and strong security. This review addresses several machine learning techniques for efficient resource management in the IoT, where machine learning (ML) and AI are crucial. It has been noted how the use of modern technologies, such as narrow band-IoT (NB-IoT) for wider coverage and Blockchain technology for security, is transforming IoHT. The last part of the review focuses on the future challenges posed by advanced technologies and services. This study provides prospective research suggestions for enhancing edge and fog computing services for healthcare with modern technologies in order to give patients with an improved quality of life.",
+    "official_url": "https://doi.org/10.7717/peerj-cs.2431",
+    "pdf_url": "https://peerj.com/articles/cs-2431.pdf",
+    "doi": "10.7717/peerj-cs.2431",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "recent_candidate",
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "A systematic review of machine learning in heart disease prediction",
+    "authors": [
+      "Tathagat Banerjee",
+      "İshak Paçal"
+    ],
+    "year": 2025,
+    "publication_date": "2025-10-28",
+    "venue": "TURKISH JOURNAL OF BIOLOGY",
+    "citation_count": 21,
+    "influential_citation_count": null,
+    "abstract": "Background/aim: Cardiovascular diseases (CVDs) are a leading cause of global mortality, prompting the need for advanced predictive tools. While machine learning (ML) offers a powerful solution, there are significant challenges to clinical translation. This systematic review synthesizes the current state of ML in heart disease prediction, evaluating algorithmic performance, data utilization, and key translational challenges. Materials and methods: Following PRISMA guidelines, a systematic search of literature published up to 2025 was conducted. From an initial pool of over 2500 records, a rigorous screening process yielded 65 studies for in-depth qualitative synthesis. Results: Analysis showed that ensemble learning models dominate prediction tasks on structured data, achieving high accuracy on benchmarks. Deep learning (DL) is increasingly applied to unstructured data like electrocardiogram signals and cardiac imaging. Despite high performance reported in models, a significant translational gap exists. This is driven by a pervasive lack of external validation, an overreliance on limited public datasets, and the black-box nature of complex models that reduces clinical trust. The adoption of explainable artificial intelligence is a key trend aimed at mitigating these challenges. Conclusion: While ML shows significant potential, its utility remains largely confined to academic settings. The future of the field depends on a fundamental research shift, rather than on incremental accuracy gains. Progress requires a concerted focus on robust external validation, the development of large-scale representative datasets, and the creation of interpretable systems that can be effectively integrated into clinical workflows to improve patient outcomes.",
+    "official_url": "https://doi.org/10.55730/1300-0152.2766",
+    "pdf_url": null,
+    "doi": "10.55730/1300-0152.2766",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "recent_candidate",
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "A Survey of Large Language Models for Financial Applications: Progress, Prospects and Challenges",
+    "authors": [
+      "Yuqi Nie",
+      "Yaxuan Kong",
+      "Xiaowen Dong",
+      "John M. Mulvey",
+      "H. Vincent Poor",
+      "Qingsong Wen",
+      "Stefan Zohren"
+    ],
+    "year": 2024,
+    "publication_date": "2024-06-15",
+    "venue": "arXiv (Cornell University)",
+    "citation_count": 29,
+    "influential_citation_count": null,
+    "abstract": "Recent advances in large language models (LLMs) have unlocked novel opportunities for machine learning applications in the financial domain. These models have demonstrated remarkable capabilities in understanding context, processing vast amounts of data, and generating human-preferred contents. In this survey, we explore the application of LLMs on various financial tasks, focusing on their potential to transform traditional practices and drive innovation. We provide a discussion of the progress and advantages of LLMs in financial contexts, analyzing their advanced technologies as well as prospective capabilities in contextual understanding, transfer learning flexibility, complex emotion detection, etc. We then highlight this survey for categorizing the existing literature into key application areas, including linguistic tasks, sentiment analysis, financial time series, financial reasoning, agent-based modeling, and other applications. For each application area, we delve into specific methodologies, such as textual analysis, knowledge-based analysis, forecasting, data augmentation, planning, decision support, and simulations. Furthermore, a comprehensive collection of datasets, model assets, and useful codes associated with mainstream applications are presented as resources for the researchers and practitioners. Finally, we outline the challenges and opportunities for future research, particularly emphasizing a number of distinctive aspects in this field. We hope our work can help facilitate the adoption and further development of LLMs in the financial sector.",
+    "official_url": "https://doi.org/10.48550/arxiv.2406.11903",
+    "pdf_url": "https://arxiv.org/pdf/2406.11903",
+    "doi": "10.48550/arxiv.2406.11903",
+    "arxiv_id": "2406.11903",
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "recent_candidate",
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "Data Science in Transportation Networks with Graph Neural Networks: A Review and Outlook",
+    "authors": [
+      "Jiawei Xue",
+      "Ruichen Tan",
+      "Jianzhu Ma",
+      "Satish V. Ukkusuri"
+    ],
+    "year": 2025,
+    "publication_date": "2025-05-24",
+    "venue": "Data Science for Transportation",
+    "citation_count": 18,
+    "influential_citation_count": null,
+    "abstract": "Abstract Data science in transportation networks (DSTNs) refers to using diverse types of spatio-temporal data for various transportation tasks, including pattern analysis, traffic prediction, and traffic controls. Graph neural networks (GNNs) are essential in many DSTN problems due to their capability to represent spatial correlations between entities. Between 2016 and 2024, the notable applications of GNNs in DSTNs have extended to multiple fields, such as traffic prediction and operation. However, existing reviews have primarily focused on traffic prediction tasks. To fill this gap, this study provides a timely and insightful summary of GNNs in DSTNs, highlighting new progress in prediction and operation from academic and industry perspectives, which are missing in existing reviews. First, we present and analyze various DSTN problems, followed by classical and recent GNN models. Second, we delve into key works in three areas: (1) traffic prediction, (2) traffic operation, and (3) industry involvement, such as Google Maps, Amap, and Baidu Maps. Along these directions, we discuss new research opportunities based on the significance of transportation problems and data availability. Finally, we compile resources, such as data, code, and other learning materials to foster interdisciplinary communication. This review, driven by recent trends in GNNs in DSTN studies since 2023, could democratize abundant datasets and efficient GNN methods for various transportation problems including prediction and operation.",
+    "official_url": "https://doi.org/10.1007/s42421-025-00124-6",
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/s42421-025-00124-6.pdf",
+    "doi": "10.1007/s42421-025-00124-6",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "recent_candidate",
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "A review of named entity recognition: from learning methods to modelling paradigms and tasks",
+    "authors": [
+      "Wei Liang Seow",
+      "Iti Chaturvedi",
+      "Amber Hogarth",
+      "Rui Mao",
+      "Erik Cambria"
+    ],
+    "year": 2025,
+    "publication_date": "2025-07-16",
+    "venue": "Artificial Intelligence Review",
+    "citation_count": 17,
+    "influential_citation_count": null,
+    "abstract": "Abstract Named Entity Recognition (NER) is commonly used when summarising news articles and legal documents. It can extract the names of politicians or organisations and help determine the aspect of a positive or negative sentiment. Previous surveys have only provided a shallow review of NER with respect to a certain datatype. In contrast, here a much deeper coverage of different approaches is provided. First articles with respect to the learning method are discussed, such as supervised or unsupervised. Next, popular models that combine two or more learning methods are introduced in a bottom-up approach. The most popular NER algorithms are compared on a recently crawled 2024 election dataset from Australia. The effect of different parameters such as number of epochs and learning rate is explored. It is concluded that pre-trained NER models are limited in their ability to model new entities and disambiguate their context. Using the sentiment score together with a state space model over entities in a sentence might help overcome these challenges.",
+    "official_url": "https://doi.org/10.1007/s10462-025-11321-8",
+    "pdf_url": null,
+    "doi": "10.1007/s10462-025-11321-8",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "recent_candidate",
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "Vision-Language-Action Models for Robotics: A Review Towards Real-World Applications",
+    "authors": [
+      "Kento Kawaharazuka",
+      "Jihoon Oh",
+      "Jun Yamada",
+      "Ingmar Posner",
+      "Yuke Zhu"
+    ],
+    "year": 2025,
+    "publication_date": "2025-01-01",
+    "venue": "IEEE Access",
+    "citation_count": 16,
+    "influential_citation_count": null,
+    "abstract": "Amid growing efforts to leverage advances in large language models (LLMs) and visionlanguage models (VLMs) for robotics, Vision-Language-Action (VLA) models have recently gained significant attention. By unifying vision, language, and action data at scale, which have traditionally been studied separately, VLA models aim to learn policies that generalise across diverse tasks, objects, embodiments, and environments. This generalisation capability is expected to enable robots to solve novel downstream tasks with minimal or no additional task-specific data, facilitating more flexible and scalable real-world deployment. Unlike previous surveys that focus narrowly on action representations or high-level model architectures, this work offers a comprehensive, full-stack review, integrating both software and hardware components of VLA systems. In particular, this paper provides a systematic review of VLAs, covering their strategy and architectural transition, architectures and building blocks, modality-specific processing techniques, and learning paradigms. In addition, to support the deployment of VLAs in real-world robotic applications, we also review commonly used robot platforms, data collection strategies, publicly available datasets, data augmentation methods, and evaluation benchmarks. Throughout this comprehensive survey, this paper aims to offer practical guidance for the robotics community in applying VLAs to real-world robotic systems. All references categorized by training approach, evaluation method, modality, and dataset are available in the table on our project website: https://vla-survey.github.io.",
+    "official_url": "https://doi.org/10.1109/access.2025.3609980",
+    "pdf_url": null,
+    "doi": "10.1109/access.2025.3609980",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "recent_candidate",
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "Against The Achilles' Heel: A Survey on Red Teaming for Generative Models",
+    "authors": [
+      "Lizhi Lin",
+      "Honglin Mu",
+      "Zenan Zhai",
+      "Minghan Wang",
+      "Yu‐Xia Wang",
+      "Renxi Wang",
+      "Junjie Gao",
+      "Yixuan Zhang",
+      "Wanxiang Che",
+      "Timothy Baldwin",
+      "Xudong Han",
+      "Haonan Li"
+    ],
+    "year": 2025,
+    "publication_date": "2025-02-05",
+    "venue": "Journal of Artificial Intelligence Research",
+    "citation_count": 13,
+    "influential_citation_count": null,
+    "abstract": "Generative models are rapidly gaining popularity and being integrated into everyday applications, raising concerns over their safe use as various vulnerabilities are exposed. In light of this, the field of red teaming is undergoing fast-paced growth, highlighting the need for a comprehensive survey covering the entire pipeline and addressing emerging topics. Our extensive survey, which examines over 120 papers, introduces a taxonomy of fine-grained attack strategies grounded in the inherent capabilities of language models. Additionally, we have developed the “searcher” framework to unify various automatic red teaming approaches. Moreover, our survey covers novel areas including multimodal attacks and defenses, risks around LLM-based agents, overkill of harmless queries, and the balance between harmlessness and helpfulness. Warning: This paper contains examples that may be offensive, harmful, or biased.",
+    "official_url": "https://doi.org/10.1613/jair.1.17654",
+    "pdf_url": null,
+    "doi": "10.1613/jair.1.17654",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "recent_candidate",
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "Knowledge distillation and dataset distillation of large language models: emerging trends, challenges, and future directions",
+    "authors": [
+      "Luyang Fang",
+      "Xiaowei Yu",
+      "Jiazhang Cai",
+      "Yongkai Chen",
+      "Shushan Wu",
+      "Zhengliang Liu",
+      "Zhenyuan Yang",
+      "Haoran Lu",
+      "Xilin Gong",
+      "Yufang Liu",
+      "Terry Ma",
+      "Wei Ruan",
+      "Ali Abbasi",
+      "Jing Zhang",
+      "Tao Wang",
+      "Ehsan Latif",
+      "Wei Liu",
+      "Wei Zhang",
+      "Soheil Kolouri",
+      "Xiaoming Zhaı",
+      "Dajiang Zhu",
+      "Wenqin Zhong",
+      "Tianming Liu",
+      "Ping Ma"
+    ],
+    "year": 2025,
+    "publication_date": "2025-11-20",
+    "venue": "Artificial Intelligence Review",
+    "citation_count": 12,
+    "influential_citation_count": null,
+    "abstract": "The exponential growth of Large Language Models (LLMs) continues to highlight the need for efficient strategies to meet ever-expanding computational and data demands. This survey provides a comprehensive analysis of two complementary paradigms: Knowledge Distillation (KD) and Dataset Distillation (DD), both aimed at compressing LLMs while preserving their advanced reasoning capabilities and linguistic diversity. We first examine key methodologies in KD, such as task-specific alignment, rationale-based training, and multi-teacher frameworks, alongside DD techniques that synthesize compact, high-impact datasets through optimization-based gradient matching, latent space regularization, and generative synthesis. Building on these foundations, we explore how integrating KD and DD can produce more effective and scalable compression strategies. Together, these approaches address persistent challenges in model scalability, architectural heterogeneity, and the preservation of emergent LLM abilities. We further highlight applications across domains such as healthcare and education, where distillation enables efficient deployment without sacrificing performance. Despite substantial progress, open challenges remain in preserving emergent reasoning and linguistic diversity, enabling efficient adaptation to continually evolving teacher models and datasets, and establishing comprehensive evaluation protocols. By synthesizing methodological innovations, theoretical foundations, and practical insights, our survey charts a path toward sustainable, resource-efficient LLMs through the tighter integration of KD and DD principles.",
+    "official_url": "https://doi.org/10.1007/s10462-025-11423-3",
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/s10462-025-11423-3.pdf",
+    "doi": "10.1007/s10462-025-11423-3",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "recent_candidate",
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "Retrieval-Augmented Generation with Graphs (GraphRAG)",
+    "authors": [
+      "Haoyu Han",
+      "Yu Wang",
+      "Harry Shomer",
+      "Kai Guo",
+      "Jiayuan Ding",
+      "Lei, Yongjia",
+      "Mahantesh Halappanavar",
+      "Ryan A. Rossi",
+      "Subhabrata Mukherjee",
+      "Xianfeng Tang",
+      "Qi He",
+      "Zhigang Hua",
+      "Bo Long",
+      "Tong Zhao",
+      "Neil Shah",
+      "Amin Javari",
+      "Yinglong Xia",
+      "Jiliang Tang"
+    ],
+    "year": 2024,
+    "publication_date": "2024-12-31",
+    "venue": "arXiv (Cornell University)",
+    "citation_count": 17,
+    "influential_citation_count": null,
+    "abstract": "Retrieval-augmented generation (RAG) is a powerful technique that enhances downstream task execution by retrieving additional information, such as knowledge, skills, and tools from external sources. Graph, by its intrinsic \"nodes connected by edges\" nature, encodes massive heterogeneous and relational information, making it a golden resource for RAG in tremendous real-world applications. As a result, we have recently witnessed increasing attention on equipping RAG with Graph, i.e., GraphRAG. However, unlike conventional RAG, where the retriever, generator, and external data sources can be uniformly designed in the neural-embedding space, the uniqueness of graph-structured data, such as diverse-formatted and domain-specific relational knowledge, poses unique and significant challenges when designing GraphRAG for different domains. Given the broad applicability, the associated design challenges, and the recent surge in GraphRAG, a systematic and up-to-date survey of its key concepts and techniques is urgently desired. Following this motivation, we present a comprehensive and up-to-date survey on GraphRAG. Our survey first proposes a holistic GraphRAG framework by defining its key components, including query processor, retriever, organizer, generator, and data source. Furthermore, recognizing that graphs in different domains exhibit distinct relational patterns and require dedicated designs, we review GraphRAG techniques uniquely tailored to each domain. Finally, we discuss research challenges and brainstorm directions to inspire cross-disciplinary opportunities. Our survey repository is publicly maintained at https://github.com/Graph-RAG/GraphRAG/.",
+    "official_url": "https://doi.org/10.48550/arxiv.2501.00309",
+    "pdf_url": "https://arxiv.org/pdf/2501.00309",
+    "doi": "10.48550/arxiv.2501.00309",
+    "arxiv_id": "2501.00309",
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "recent_candidate",
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "Large Language Model-Based Agents for Software Engineering: A Survey",
+    "authors": [
+      "Junwei Liu",
+      "Kaixin Wang",
+      "Yixuan Chen",
+      "Xin Peng",
+      "Zhenpeng Chen",
+      "Lingming Zhang",
+      "Yiling Lou"
+    ],
+    "year": 2024,
+    "publication_date": "2024-09-04",
+    "venue": "arXiv (Cornell University)",
+    "citation_count": 13,
+    "influential_citation_count": null,
+    "abstract": "The recent advance in Large Language Models (LLMs) has shaped a new paradigm of AI agents, i.e., LLM-based agents. Compared to standalone LLMs, LLM-based agents substantially extend the versatility and expertise of LLMs by enhancing LLMs with the capabilities of perceiving and utilizing external resources and tools. To date, LLM-based agents have been applied and shown remarkable effectiveness in Software Engineering (SE). The synergy between multiple agents and human interaction brings further promise in tackling complex real-world SE problems. In this work, we present a comprehensive and systematic survey on LLM-based agents for SE. We collect 124 papers and categorize them from two perspectives, i.e., the SE and agent perspectives. In addition, we discuss open challenges and future directions in this critical domain. The repository of this survey is at https://github.com/FudanSELab/Agent4SE-Paper-List.",
+    "official_url": "https://doi.org/10.48550/arxiv.2409.02977",
+    "pdf_url": "https://arxiv.org/pdf/2409.02977",
+    "doi": "10.48550/arxiv.2409.02977",
+    "arxiv_id": "2409.02977",
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "recent_candidate",
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "Generative AI for Power Grid Operations",
+    "authors": [
+      "Seong‐Ho Choi",
+      "Rishabh Jain",
+      "Cong Feng",
+      "Patrick Emami",
+      "Hongming Zhang",
+      "Junho Hong",
+      "Taesic Kim",
+      "SangWoo Park",
+      "Fei Ding",
+      "Murali Baggu",
+      "Benjamin Kroposki"
+    ],
+    "year": 2024,
+    "publication_date": "2024-11-13",
+    "venue": null,
+    "citation_count": 12,
+    "influential_citation_count": null,
+    "abstract": "Generative artificial intelligence (AI) has captured into the mainstream, demonstrating capabilities that once belonged solely to the realm of human cognition. From defeating world champions in complex games to generating human-quality text and images, Generative AI has proven its potential to revolutionize countless industries. The electric power grid is no exception. Generative AI's ability to process vast amounts of data rapidly, assist decision support and identify patterns could significantly enhance power grid operations. For example, Generative AI could improve state estimation where measurements are not available or integrate renewable energy sources more efficiently with probabilistic forecasting. The key contributions of this whitepaper are outlined below: (1) Comprehensive overview of Generative AI's applications in power grid operations: It highlights the opportunities in areas such as forecasting, state estimation, and demonstrating the potential for enhancing efficiency, reliability, and resilience. (2) Expanding Generative AI's impact through synergies with emerging technologies: The paper introduce NREL developed eGridGPT and explores how AI orchestration, multi-agent systems, and Digital Twins can collaborate to optimize grid operations, addressing the complexities of a decarbonized and electrified future. (3) In-depth analysis of challenges in implementing Generative AI: This includes considerations like data availability and quality, model validation, certification, and ethical concerns, ensuring responsible AI deployment. (4) Emphasizing human-AI collaboration: The whitepaper underscores the importance of trustworthy, transparency, and explainability in AI systems to promote seamless interaction between human operators and AI, ultimately improving decision-making. (5) Exploring future research and development: It identifies critical areas for further advancement to fully realize Generative AI's potential in power grid operations. This whitepaper serves as a valuable resource for researchers, practitioners, and policymakers looking to harness Generative AI for a more reliable, stable, and cost-effective power grid.",
+    "official_url": "https://doi.org/10.2172/2477920",
+    "pdf_url": null,
+    "doi": "10.2172/2477920",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "recent_candidate",
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "Collaborative Multi-Robot Search and Rescue: Planning, Coordination, Perception, and Active Vision",
+    "authors": [
+      "Jorge Peña Queralta",
+      "Jussi Taipalmaa",
+      "Bilge Can Pullinen",
+      "Victor Kathan Sarker",
+      "Tuan Nguyen Gia",
+      "Hannu Tenhunen",
+      "Moncef Gabbouj",
+      "Jenni Raitoharju",
+      "Tomi Westerlund"
+    ],
+    "year": 2020,
+    "publication_date": "2020-01-01",
+    "venue": "IEEE Access",
+    "citation_count": 475,
+    "influential_citation_count": null,
+    "abstract": "Search and rescue (SAR) operations can take significant advantage from supporting autonomous or teleoperated robots and multi-robot systems. These can aid in mapping and situational assessment, monitoring and surveillance, establishing communication networks, or searching for victims. This paper provides a review of multi-robot systems supporting SAR operations, with system-level considerations and focusing on the algorithmic perspectives for multi-robot coordination and perception. This is, to the best of our knowledge, the first survey paper to cover (i) heterogeneous SAR robots in different environments, (ii) active perception in multi-robot systems, while (iii) giving two complementary points of view from the multi-agent perception and control perspectives. We also discuss the most significant open research questions: shared autonomy, sim-to-real transferability of existing methods, awareness of victims' conditions, coordination and interoperability in heterogeneous multi-robot systems, and active perception. The different topics in the survey are put in the context of the different challenges and constraints that various types of robots (ground, aerial, surface, or underwater) encounter in different SAR environments (maritime, urban, wilderness, or other post-disaster scenarios). The objective of this survey is to serve as an entry point to the various aspects of multi-robot SAR systems to researchers in both the machine learning and control fields by giving a global overview of the main approaches being taken in the SAR robotics area.",
+    "official_url": "https://doi.org/10.1109/access.2020.3030190",
+    "pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/8948470/09220149.pdf",
+    "doi": "10.1109/access.2020.3030190",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "A Systematic Review of Advanced Sensor Technologies for Non-Destructive Testing and Structural Health Monitoring",
+    "authors": [
+      "Sahar Hassani",
+      "Ulrike Dackermann"
+    ],
+    "year": 2023,
+    "publication_date": "2023-02-15",
+    "venue": "Sensors",
+    "citation_count": 402,
+    "influential_citation_count": null,
+    "abstract": "This paper reviews recent advances in sensor technologies for non-destructive testing (NDT) and structural health monitoring (SHM) of civil structures. The article is motivated by the rapid developments in sensor technologies and data analytics leading to ever-advancing systems for assessing and monitoring structures. Conventional and advanced sensor technologies are systematically reviewed and evaluated in the context of providing input parameters for NDT and SHM systems and for their suitability to determine the health state of structures. The presented sensing technologies and monitoring systems are selected based on their capabilities, reliability, maturity, affordability, popularity, ease of use, resilience, and innovation. A significant focus is placed on evaluating the selected technologies and associated data analytics, highlighting limitations, advantages, and disadvantages. The paper presents sensing techniques such as fiber optics, laser vibrometry, acoustic emission, ultrasonics, thermography, drones, microelectromechanical systems (MEMS), magnetostrictive sensors, and next-generation technologies.",
+    "official_url": "https://doi.org/10.3390/s23042204",
+    "pdf_url": "https://www.mdpi.com/1424-8220/23/4/2204/pdf?version=1677141796",
+    "doi": "10.3390/s23042204",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "A Survey of Machine Learning for Indoor Positioning",
+    "authors": [
+      "Ahasanun Nessa",
+      "Bhagawat Adhikari",
+      "Fatima Hussain",
+      "Xavier Fernando"
+    ],
+    "year": 2020,
+    "publication_date": "2020-01-01",
+    "venue": "IEEE Access",
+    "citation_count": 255,
+    "influential_citation_count": null,
+    "abstract": "Widespread proliferation of wireless coverage has enabled culmination of number of advanced location-based services (LBS). Continuous tracking of accurate physical location is the foundation of these services, which is a challenging task especially indoors. Multitude of techniques and algorithms have been proposed for indoor positioning systems (IPS's). However, accuracy, reliability, scalability and, adaptability to the environment still remain as challenges for widespread deployment. Especially, unpredictable radio propagation characteristics in vastly varying indoor environments plus access technology limitations contribute to these challenges. Machine learning (ML) approaches have been widely attempted recently to overcome these challenges with reasonable success. In this paper, we aim to provide a comprehensive survey of ML enabled localization techniques using most common wireless technologies. First, we provide a brief background on indoor localization techniques. Afterwards, we discuss various ML techniques (supervised and unsupervised) that could alleviate different challenges in indoor localization including Non-line-of-sight (NLOS) issue, device heterogeneity and environmental variations with reasonable complexity. The trade-offs among multitude of issues are discussed using numerous published results. We also discuss how the ML algorithms can be effectively used for fusing different technologies and algorithms to achieve a comprehensive IPS. In essence, this survey will serve as a reference material to acquire a detailed knowledge on recent development of machine learning for accurate indoor positioning.",
+    "official_url": "https://doi.org/10.1109/access.2020.3039271",
+    "pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/6514899/09264122.pdf",
+    "doi": "10.1109/access.2020.3039271",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "Graph-Based Deep Learning for Medical Diagnosis and Analysis: Past, Present and Future",
+    "authors": [
+      "David Ahmedt‐Aristizabal",
+      "Mohammad Ali Armin",
+      "Simon Denman",
+      "Clinton Fookes",
+      "Lars Petersson"
+    ],
+    "year": 2021,
+    "publication_date": "2021-07-12",
+    "venue": "Sensors",
+    "citation_count": 239,
+    "influential_citation_count": null,
+    "abstract": "With the advances of data-driven machine learning research, a wide variety of prediction problems have been tackled. It has become critical to explore how machine learning and specifically deep learning methods can be exploited to analyse healthcare data. A major limitation of existing methods has been the focus on grid-like data; however, the structure of physiological recordings are often irregular and unordered, which makes it difficult to conceptualise them as a matrix. As such, graph neural networks have attracted significant attention by exploiting implicit information that resides in a biological system, with interacting nodes connected by edges whose weights can be determined by either temporal associations or anatomical junctions. In this survey, we thoroughly review the different types of graph architectures and their applications in healthcare. We provide an overview of these methods in a systematic manner, organized by their domain of application including functional connectivity, anatomical structure, and electrical-based analysis. We also outline the limitations of existing techniques and discuss potential directions for future research.",
+    "official_url": "https://doi.org/10.3390/s21144758",
+    "pdf_url": "https://www.mdpi.com/1424-8220/21/14/4758/pdf?version=1626182636",
+    "doi": "10.3390/s21144758",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "News recommender system: a review of recent progress, challenges, and opportunities",
+    "authors": [
+      "Shaina Raza",
+      "Chen Ding"
+    ],
+    "year": 2021,
+    "publication_date": "2021-07-21",
+    "venue": "Artificial Intelligence Review",
+    "citation_count": 196,
+    "influential_citation_count": null,
+    "abstract": null,
+    "official_url": "https://doi.org/10.1007/s10462-021-10043-x",
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/s10462-021-10043-x.pdf",
+    "doi": "10.1007/s10462-021-10043-x",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "Artificial Intelligence and Biosensors in Healthcare and Its Clinical Relevance: A Review",
+    "authors": [
+      "Rizwan Qureshi",
+      "Muhammad Irfan",
+      "Hazrat Ali",
+      "Arshad Khan",
+      "Aditya Shekhar Nittala",
+      "Shawkat Ali",
+      "Abbas Shah",
+      "Taimoor Muzaffar Gondal",
+      "Ferhat Sadak",
+      "Zubair Shah",
+      "Muhammad Usman Hadi",
+      "Sheheryar Khan",
+      "Qasem Al-Tashi",
+      "Jia Wu",
+      "Amine Bermak",
+      "Tanvir Alam"
+    ],
+    "year": 2023,
+    "publication_date": "2023-01-01",
+    "venue": "IEEE Access",
+    "citation_count": 152,
+    "influential_citation_count": null,
+    "abstract": "Data generated from sources such as wearable sensors, medical imaging, personal health records, pathology records, and public health organizations have resulted in a massive information increase in the medical sciences over the last decade. Advances in computational hardware, such as cloud computing, Graphical Processing Units (GPUs), and Tensor Processing Units (TPUs), provide the means to utilize these data. Consequently, many Artificial Intelligence (AI)-based methods have been developed to infer from large healthcare data. Here, we present an overview of recent progress in artificial intelligence and biosensors in medical and life sciences. We discuss the role of machine learning in medical imaging, precision medicine, and biosensors for the Internet of Things (IoT). We review the most recent advancements in wearable biosensing technologies that use AI to assist in monitoring bodily electro-physiological and electro-chemical signals and disease diagnosis, demonstrating the trend towards personalized medicine with highly effective, inexpensive, and precise point-of-care treatment. Furthermore, an overview of the advances in computing technologies, such as accelerated artificial intelligence, edge computing, and federated learning for medical data, are also documented. Finally, we investigate challenges in data-driven AI approaches, the potential issues that biosensors and IoT-based healthcare generate, and the distribution shifts that occur among different data modalities, concluding with an overview of future prospects.",
+    "official_url": "https://doi.org/10.1109/access.2023.3285596",
+    "pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/6514899/10149321.pdf",
+    "doi": "10.1109/access.2023.3285596",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "Training-free thick cloud removal for Sentinel-2 imagery using value propagation interpolation",
+    "authors": [
+      "Laurens Arp",
+      "Holger H. Hoos",
+      "Peter M. van Bodegom",
+      "Alistair Francis",
+      "James Wheeler",
+      "Dean van Laar",
+      "Mitra Baratchi"
+    ],
+    "year": 2024,
+    "publication_date": "2024-08-07",
+    "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+    "citation_count": 16,
+    "influential_citation_count": null,
+    "abstract": "Remote sensing imagery has an ever-increasing impact on important downstream applications, such as vegetation monitoring and climate change modelling. Clouds obscuring parts of the images create a substantial bottleneck in most machine learning tasks that use remote sensing data, and being robust to this issue is an important technical challenge. In many cases, cloudy images cannot be used in a machine learning pipeline, leading to either the removal of the images altogether, or to using suboptimal solutions reliant on recent cloud-free imagery or the availability of pre-trained models for the exact use case. In this work, we propose VPint2, a cloud removal method built upon the VPint algorithm, an easy-to-apply data-driven spatial interpolation method requiring no prior training, to address the problem of cloud removal. This method leverages previously sensed cloud-free images to represent the spatial structure of a region, which is then used to propagate up-to-date information from non-cloudy pixels to cloudy ones. We also created a benchmark dataset called SEN2-MSI-T, composed of 20 scenes with 5 full-sized images each, belonging to five common land cover classes. We used this dataset to evaluate our method against three alternatives: mosaicking, an AutoML-based regression method, and the nearest similar pixel interpolator. Additionally, we compared against two previously published neural network-based methods on SEN2-MSI-T, and evaluate our method on a subset of the popular SEN12MS-CR-TS benchmark dataset. The methods are compared using several performance metrics, including the structural similarity index, mean absolute error, and error rates on a downstream NDVI derivation task. Our experimental results show that VPint2 performed significantly better than competing methods over 20 experimental conditions, improving performance by 2.4% to 34.3% depending on the condition. We also found that the performance of VPint2 only decreases marginally as the temporal distance of its reference image increases, and that, unlike typical interpolation methods, the performance of VPint2 remains strong for larger percentages of cloud cover. Our findings furthermore support a cloud removal evaluation approach founded on the transfer of cloud masks over the use of cloud-free previous acquisitions as ground truth.",
+    "official_url": "https://doi.org/10.1016/j.isprsjprs.2024.07.030",
+    "pdf_url": null,
+    "doi": "10.1016/j.isprsjprs.2024.07.030",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "recent_candidate",
+      "sota_candidate"
+    ]
+  },
+  {
+    "title": "Clinician checklist for assessing suitability of machine learning applications in healthcare",
+    "authors": [
+      "Ian Scott",
+      "Stacy M. Carter",
+      "Enrico Coiera"
+    ],
+    "year": 2021,
+    "publication_date": "2021-02-01",
+    "venue": "BMJ Health & Care Informatics",
+    "citation_count": 140,
+    "influential_citation_count": null,
+    "abstract": "Machine learning algorithms are being used to screen and diagnose disease, prognosticate and predict therapeutic responses. Hundreds of new algorithms are being developed, but whether they improve clinical decision making and patient outcomes remains uncertain. If clinicians are to use algorithms, they need to be reassured that key issues relating to their validity, utility, feasibility, safety and ethical use have been addressed. We propose a checklist of 10 questions that clinicians can ask of those advocating for the use of a particular algorithm, but which do not expect clinicians, as non-experts, to demonstrate mastery over what can be highly complex statistical and computational concepts. The questions are: (1) What is the purpose and context of the algorithm? (2) How good were the data used to train the algorithm? (3) Were there sufficient data to train the algorithm? (4) How well does the algorithm perform? (5) Is the algorithm transferable to new clinical settings? (6) Are the outputs of the algorithm clinically intelligible? (7) How will this algorithm fit into and complement current workflows? (8) Has use of the algorithm been shown to improve patient care and outcomes? (9) Could the algorithm cause patient harm? and (10) Does use of the algorithm raise ethical, legal or social concerns? We provide examples where an algorithm may raise concerns and apply the checklist to a recent review of diagnostic imaging applications. This checklist aims to assist clinicians in assessing algorithm readiness for routine care and identify situations where further refinement and evaluation is required prior to large-scale use.",
+    "official_url": "https://doi.org/10.1136/bmjhci-2020-100251",
+    "pdf_url": "https://informatics.bmj.com/content/bmjhci/28/1/e100251.full.pdf",
+    "doi": "10.1136/bmjhci-2020-100251",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "A Survey of Available Corpora For Building Data-Driven Dialogue Systems: The Journal Version",
+    "authors": [
+      "Iulian Vlad Serban",
+      "Ryan Lowe",
+      "Peter Henderson",
+      "Laurent Charlin",
+      "Joëlle Pineau"
+    ],
+    "year": 2018,
+    "publication_date": "2018-05-11",
+    "venue": "Dialogue & Discourse",
+    "citation_count": 147,
+    "influential_citation_count": null,
+    "abstract": "During the past decade, several areas of speech and language understanding have witnessed substantial breakthroughs from the use of data-driven models. In the area of dialogue systems, the trend is less obvious, and most practical systems are still built through significant engineering and expert knowledge. Nevertheless, several recent results suggest that data-driven approaches are feasible and quite promising. To facilitate research in this area, we have carried out a wide survey of publicly available datasets suitable for data-driven learning of dialogue systems. We discuss important characteristics of these datasets, how they can be used to learn diverse dialogue strategies, and their other potential uses. We also examine methods for transfer learning between datasets and the use of external knowledge. Finally, we discuss appropriate choice of evaluation metrics for the learning objective.",
+    "official_url": "https://doi.org/10.5087/dad.2018.101",
+    "pdf_url": null,
+    "doi": "10.5087/dad.2018.101",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "survey_candidate"
+    ]
+  },
+  {
+    "title": "Explainable Artificial Intelligence (XAI) 2.0: A manifesto of open challenges and interdisciplinary research directions",
+    "authors": [
+      "Luca Longo",
+      "Mario Brčić",
+      "Federico Cabitza",
+      "Jaesik Choi",
+      "Roberto Confalonieri",
+      "Javier Del Ser",
+      "Riccardo Guidotti",
+      "Yoichi Hayashi",
+      "Francisco Herrera",
+      "Andreas Holzinger",
+      "Richard Jiang",
+      "Hassan Khosravi",
+      "Freddy Lécué",
+      "Gianclaudio Malgieri",
+      "Andrés Páez",
+      "Wojciech Samek",
+      "Johannes Schneider",
+      "Timo Speith",
+      "Simone Stumpf"
+    ],
+    "year": 2024,
+    "publication_date": "2024-02-15",
+    "venue": "Information Fusion",
+    "citation_count": 451,
+    "influential_citation_count": null,
+    "abstract": "Understanding black box models has become paramount as systems based on opaque Artificial Intelligence (AI) continue to flourish in diverse real-world applications. In response, Explainable AI (XAI) has emerged as a field of research with practical and ethical benefits across various domains. This paper highlights the advancements in XAI and its application in real-world scenarios and addresses the ongoing challenges within XAI, emphasizing the need for broader perspectives and collaborative efforts. We bring together experts from diverse fields to identify open problems, striving to synchronize research agendas and accelerate XAI in practical applications. By fostering collaborative discussion and interdisciplinary cooperation, we aim to propel XAI forward, contributing to its continued success. We aim to develop a comprehensive proposal for advancing XAI. To achieve this goal, we present a manifesto of 28 open problems categorized into nine categories. These challenges encapsulate the complexities and nuances of XAI and offer a road map for future research. For each problem, we provide promising research directions in the hope of harnessing the collective intelligence of interested stakeholders.",
+    "official_url": "https://doi.org/10.1016/j.inffus.2024.102301",
+    "pdf_url": null,
+    "doi": "10.1016/j.inffus.2024.102301",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": []
+  },
+  {
+    "title": "Transforming sepsis management: AI-driven innovations in early detection and tailored therapies",
+    "authors": [
+      "Praveen Papareddy",
+      "Thamar Jessurun Lobo",
+      "Michal Holub",
+      "Hjalmar R. Bouma",
+      "Jan Máca",
+      "Nils Strodthoff",
+      "Heiko Herwald"
+    ],
+    "year": 2025,
+    "publication_date": "2025-08-19",
+    "venue": "Critical Care",
+    "citation_count": 20,
+    "influential_citation_count": null,
+    "abstract": "Sepsis remains a leading cause of mortality worldwide, driven by its clinical complexity and delayed recognition. Artificial intelligence (AI) offers promising solutions to improve sepsis care through earlier detection, risk stratification, and personalized treatment strategies. Key applications include AI-driven early warning systems, subphenotyping based on clinical and biological data, and decision support tools that adapt to real-time patient information. The integration of diverse data types, such as structured clinical data, unstructured notes, waveform signals, and molecular biomarkers, enhances the precision and timeliness of interventions. However, challenges such as algorithmic bias, limited external validation, data quality issues, and ethical considerations continue to hinder clinical implementation. Future directions focus on real-time model adaptation, multi-omics integration, and the development of generalist medical AI capable of personalized recommendations. Successfully addressing these barriers is essential for AI to deliver on its potential to transform sepsis management and support the transition toward precision-driven critical care.",
+    "official_url": "https://doi.org/10.1186/s13054-025-05588-0",
+    "pdf_url": "https://ccforum.biomedcentral.com/counter/pdf/10.1186/s13054-025-05588-0",
+    "doi": "10.1186/s13054-025-05588-0",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "recent_candidate"
+    ]
+  },
+  {
+    "title": "A Data-Centric AI Paradigm for Socio-Industrial and Global Challenges",
+    "authors": [
+      "Abdul Majeed",
+      "Seong Oun Hwang"
+    ],
+    "year": 2024,
+    "publication_date": "2024-06-01",
+    "venue": "Electronics",
+    "citation_count": 13,
+    "influential_citation_count": null,
+    "abstract": "Due to huge investments by both the public and private sectors, artificial intelligence (AI) has made tremendous progress in solving multiple real-world problems such as disease diagnosis, chatbot misbehavior, and crime control. However, the large-scale development and widespread adoption of AI have been hindered by the model-centric mindset that only focuses on improving the code/architecture of AI models (e.g., tweaking the network architecture, shrinking model size, tuning hyper-parameters, etc.). Generally, AI encompasses a model (or code) that solves a given problem by extracting salient features from underlying data. However, when the AI model yields a low performance, developers iteratively improve the code/algorithm without paying due attention to other aspects such as data. This model-centric AI (MC-AI) approach is limited to only those few businesses/applications (language models, text analysis, etc.) where big data readily exists, and it cannot offer a feasible solution when good data are not available. However, in many real-world cases, giant datasets either do not exist or cannot be curated. Therefore, the AI community is searching for appropriate solutions to compensate for the lack of giant datasets without compromising model performance. In this context, we need a data-centric AI (DC-AI) approach in order to solve the problems faced by the conventional MC-AI approach, and to enhance the applicability of AI technology to domains where data are limited. From this perspective, we analyze and compare MC-AI and DC-AI, and highlight their working mechanisms. Then, we describe the crucial problems (social, performance, drift, affordance, etc.) of the conventional MC-AI approach, and identify opportunities to solve those crucial problems with DC-AI. We also provide details concerning the development of the DC-AI approach, and discuss many techniques that are vital in bringing DC-AI from theory to practice. Finally, we highlight enabling technologies that can contribute to realizing DC-AI, and discuss various noteworthy use cases where DC-AI is more suitable than MC-AI. Through this analysis, we intend to open up a new direction in AI technology to solve global problems (e.g., climate change, supply chain disruption) that are threatening human well-being around the globe.",
+    "official_url": "https://doi.org/10.3390/electronics13112156",
+    "pdf_url": "https://www.mdpi.com/2079-9292/13/11/2156/pdf?version=1717379173",
+    "doi": "10.3390/electronics13112156",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": [
+      "recent_candidate"
+    ]
+  },
+  {
+    "title": "Can Large Language Models Transform Computational Social Science?",
+    "authors": [
+      "Caleb Ziems",
+      "William A. Held",
+      "Omar Ahmed Shaikh",
+      "Jiaao Chen",
+      "Zhehao Zhang",
+      "Diyi Yang"
+    ],
+    "year": 2023,
+    "publication_date": "2023-12-12",
+    "venue": "Computational Linguistics",
+    "citation_count": 409,
+    "influential_citation_count": null,
+    "abstract": "Abstract Large language models (LLMs) are capable of successfully performing many language processing tasks zero-shot (without training data). If zero-shot LLMs can also reliably classify and explain social phenomena like persuasiveness and political ideology, then LLMs could augment the computational social science (CSS) pipeline in important ways. This work provides a road map for using LLMs as CSS tools. Towards this end, we contribute a set of prompting best practices and an extensive evaluation pipeline to measure the zero-shot performance of 13 language models on 25 representative English CSS benchmarks. On taxonomic labeling tasks (classification), LLMs fail to outperform the best fine-tuned models but still achieve fair levels of agreement with humans. On free-form coding tasks (generation), LLMs produce explanations that often exceed the quality of crowdworkers’ gold references. We conclude that the performance of today’s LLMs can augment the CSS research pipeline in two ways: (1) serving as zero-shot data annotators on human annotation teams, and (2) bootstrapping challenging creative generation tasks (e.g., explaining the underlying attributes of a text). In summary, LLMs are posed to meaningfully participate in social science analysis in partnership with humans.",
+    "official_url": "https://doi.org/10.1162/coli_a_00502",
+    "pdf_url": "https://direct.mit.edu/coli/article-pdf/doi/10.1162/coli_a_00502/2191886/coli_a_00502.pdf",
+    "doi": "10.1162/coli_a_00502",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": []
+  },
+  {
+    "title": "Enriching Location Representation with Detailed Semantic Information",
+    "authors": [
+      "Muehlburger, Herbert",
+      "Wotawa, Franz"
+    ],
+    "year": 2024,
+    "publication_date": "2024-01-01",
+    "venue": "arXiv (Cornell University)",
+    "citation_count": 358,
+    "influential_citation_count": null,
+    "abstract": "Cyber-physical systems (CPS) are critical to modern infrastructure, but are vulnerable to faults and anomalies that threaten their operational safety. In this work, we evaluate the use of open-source Large Language Models (LLMs), such as Mistral 7B, Llama3.1:8b-instruct-fp16, and others to detect anomalies in two distinct datasets: battery management and powertrain systems. Our methodology utilises retrieval-augmented generation (RAG) techniques, incorporating a novel two-step process where LLMs first infer operational rules from normal behavior before applying these rules for fault detection. During the experiments, we found that the original prompt design yielded strong results for the battery dataset but required modification for the powertrain dataset to improve performance. The adjusted prompt, which emphasises rule inference, significantly improved anomaly detection for the powertrain dataset. Experimental results show that models like Mistral 7B achieved F1-scores up to 0.99, while Llama3.1:8b-instruct-fp16 and Gemma 2 reached perfect F1-scores of 1.0 in complex scenarios. These findings demonstrate the impact of effective prompt design and rule inference in improving LLM-based fault detection for CPS, contributing to increased operational resilience.",
+    "official_url": "https://doi.org/10.4230/lipics.giscience.2025.3",
+    "pdf_url": "https://arxiv.org/pdf/2407.21783",
+    "doi": "10.4230/lipics.giscience.2025.3",
+    "arxiv_id": "2407.21783",
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": []
+  },
+  {
+    "title": "Fake news detection based on news content and social contexts: a transformer-based approach",
+    "authors": [
+      "Shaina Raza",
+      "Chen Ding"
+    ],
+    "year": 2022,
+    "publication_date": "2022-01-30",
+    "venue": "International Journal of Data Science and Analytics",
+    "citation_count": 266,
+    "influential_citation_count": null,
+    "abstract": null,
+    "official_url": "https://doi.org/10.1007/s41060-021-00302-z",
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/s41060-021-00302-z.pdf",
+    "doi": "10.1007/s41060-021-00302-z",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": []
+  },
+  {
+    "title": "What is Semantic Communication? A View on Conveying Meaning in the Era of Machine Intelligence",
+    "authors": [
+      "Qiao Lan",
+      "Dingzhu Wen",
+      "Zezhong Zhang",
+      "Qunsong Zeng",
+      "Xu Chen",
+      "Petar Popovski",
+      "Kaibin Huang"
+    ],
+    "year": 2021,
+    "publication_date": "2021-12-01",
+    "venue": "Journal of Communications and Information Networks",
+    "citation_count": 229,
+    "influential_citation_count": null,
+    "abstract": "In the 1940s, Claude Shannon developed the information theory focusing on quantifying the maximum data rate that can be supported by a communication channel. Guided by this fundamental work, the main theme of wireless system design up until the fifth generation (5G) was the data rate maximization. In Shannon's theory, the semantic aspect and meaning of messages were treated as largely irrelevant to communication. The classic theory started to reveal its limitations in the modern era of machine intelligence, consisting of the synergy between Internet-of-things (IoT) and artificial intelligence (AI). By broadening the scope of the classic communication-theoretic framework, in this article, we present a view of semantic communication (SemCom) and conveying meaning through the communication systems. We address three communication modalities: human-to-human (H2H), human-to-machine (H2M), and machine-to-machine (M2M) communications. The latter two represent the paradigm shift in communication and computing, and define the main theme of this article. H2M SemCom refers to semantic techniques for conveying meanings understandable not only by humans but also by machines so that they can have interaction and &#x0022;dialogue&#x0022;. On the other hand, M2M SemCom refers to effective techniques for efficiently connecting multiple machines such that they can effectively execute a specific computation task in a wireless network. The first part of this article focuses on introducing the SemCom principles including encoding, layered system architecture, and two design approaches: 1) layer-coupling design; and 2) end-to-end design using a neural network. The second part focuses on the discussion of specific techniques for different application areas of H2M SemCom [including human and AI symbiosis, recommendation, human sensing and care, and virtual reality (VR)/augmented reality (AR)] and M2M SemCom (including distributed learning, split inference, distributed consensus, and machine-vision cameras). Finally, we discuss the approach for designing SemCom systems based on knowledge graphs. We believe that this comprehensive introduction will provide a useful guide into the emerging area of SemCom that is expected to play an important role in sixth generation (6G) featuring connected intelligence and integrated sensing, computing, communication, and control.",
+    "official_url": "https://doi.org/10.23919/jcin.2021.9663101",
+    "pdf_url": "https://ieeexplore.ieee.org/ielx7/8892389/9663097/09663101.pdf",
+    "doi": "10.23919/jcin.2021.9663101",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": []
+  },
+  {
+    "title": "How artificial intelligence and machine learning can help healthcare systems respond to COVID-19",
+    "authors": [
+      "Mihaela van der Schaar",
+      "Ahmed M. Alaa",
+      "R. Andrés Floto",
+      "Alexander Gimson",
+      "Stefan Scholtes",
+      "Angela Wood",
+      "Eoin McKinney",
+      "Daniel Jarrett",
+      "Píetro Lió",
+      "Ari Ercole"
+    ],
+    "year": 2020,
+    "publication_date": "2020-12-09",
+    "venue": "Machine Learning",
+    "citation_count": 209,
+    "influential_citation_count": null,
+    "abstract": "The COVID-19 global pandemic is a threat not only to the health of millions of individuals, but also to the stability of infrastructure and economies around the world. The disease will inevitably place an overwhelming burden on healthcare systems that cannot be effectively dealt with by existing facilities or responses based on conventional approaches. We believe that a rigorous clinical and societal response can only be mounted by using intelligence derived from a variety of data sources to better utilize scarce healthcare resources, provide personalized patient management plans, inform policy, and expedite clinical trials. In this paper, we introduce five of the most important challenges in responding to COVID-19 and show how each of them can be addressed by recent developments in machine learning (ML) and artificial intelligence (AI). We argue that the integration of these techniques into local, national, and international healthcare systems will save lives, and propose specific methods by which implementation can happen swiftly and efficiently. We offer to extend these resources and knowledge to assist policymakers seeking to implement these techniques.",
+    "official_url": "https://doi.org/10.1007/s10994-020-05928-x",
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/s10994-020-05928-x.pdf",
+    "doi": "10.1007/s10994-020-05928-x",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": []
+  },
+  {
+    "title": "Bridging Neural and Computational Viewpoints on Perceptual Decision-Making",
+    "authors": [
+      "Redmond G O’Connell",
+      "Michael N. Shadlen",
+      "KongFatt Wong‐Lin",
+      "Simon P. Kelly"
+    ],
+    "year": 2018,
+    "publication_date": "2018-07-13",
+    "venue": "Trends in Neurosciences",
+    "citation_count": 224,
+    "influential_citation_count": null,
+    "abstract": "Sequential sampling models have provided a dominant theoretical framework guiding computational and neurophysiological investigations of perceptual decision-making. While these models share the basic principle that decisions are formed by accumulating sensory evidence to a bound, they come in many forms that can make similar predictions of choice behaviour despite invoking fundamentally different mechanisms. The identification of neural signals that reflect some of the core computations underpinning decision formation offers new avenues for empirically testing and refining key model assumptions. Here, we highlight recent efforts to explore these avenues and, in so doing, consider the conceptual and methodological challenges that arise when seeking to infer decision computations from complex neural data.",
+    "official_url": "https://doi.org/10.1016/j.tins.2018.06.005",
+    "pdf_url": "http://www.cell.com/article/S0166223618301668/pdf",
+    "doi": "10.1016/j.tins.2018.06.005",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": []
+  },
+  {
+    "title": "In-IDE Code Generation from Natural Language: Promise and Challenges",
+    "authors": [
+      "Frank F. Xu",
+      "Bogdan Vasilescu",
+      "Graham Neubig"
+    ],
+    "year": 2022,
+    "publication_date": "2022-03-04",
+    "venue": "ACM Transactions on Software Engineering and Methodology",
+    "citation_count": 144,
+    "influential_citation_count": null,
+    "abstract": "A great part of software development involves conceptualizing or communicating the underlying procedures and logic that needs to be expressed in programs. One major difficulty of programming is turning concept into code , especially when dealing with the APIs of unfamiliar libraries. Recently, there has been a proliferation of machine learning methods for code generation and retrieval from natural language queries , but these have primarily been evaluated purely based on retrieval accuracy or overlap of generated code with developer-written code, and the actual effect of these methods on the developer workflow is surprisingly unattested. In this article, we perform the first comprehensive investigation of the promise and challenges of using such technology inside the PyCharm IDE, asking, “At the current state of technology does it improve developer productivity or accuracy, how does it affect the developer experience, and what are the remaining gaps and challenges?” To facilitate the study, we first develop a plugin for the PyCharm IDE that implements a hybrid of code generation and code retrieval functionality, and we orchestrate virtual environments to enable collection of many user events (e.g., web browsing, keystrokes, fine-grained code edits). We ask developers with various backgrounds to complete 7 varieties of 14 Python programming tasks ranging from basic file manipulation to machine learning or data visualization, with or without the help of the plugin. While qualitative surveys of developer experience are largely positive, quantitative results with regards to increased productivity, code quality, or program correctness are inconclusive. Further analysis identifies several pain points that could improve the effectiveness of future machine learning-based code generation/retrieval developer assistants and demonstrates when developers prefer code generation over code retrieval and vice versa. We release all data and software to pave the road for future empirical studies on this topic, as well as development of better code generation models.",
+    "official_url": "https://doi.org/10.1145/3487569",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3487569",
+    "doi": "10.1145/3487569",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning",
+    "candidate_tags": []
+  },
+  {
+    "title": "Automated telephone communication systems for preventive healthcare and management of long-term conditions",
+    "authors": [
+      "Paul Posadzki",
+      "Nikolaos Mastellos",
+      "Rebecca Ryan",
+      "Laura H. Gunn",
+      "Lambert Felix",
+      "Yannis Pappas",
+      "Marie‐Pierre Gagnon",
+      "Steven A. Julious",
+      "Liming Xiang",
+      "Brian Oldenburg",
+      "Josip Car"
+    ],
+    "year": 2016,
+    "publication_date": "2016-12-14",
+    "venue": "Cochrane Database of Systematic Reviews",
+    "citation_count": 130,
+    "influential_citation_count": null,
+    "abstract": "BACKGROUND: Automated telephone communication systems (ATCS) can deliver voice messages and collect health-related information from patients using either their telephone's touch-tone keypad or voice recognition software. ATCS can supplement or replace telephone contact between health professionals and patients. There are four different types of ATCS: unidirectional (one-way, non-interactive voice communication), interactive voice response (IVR) systems, ATCS with additional functions such as access to an expert to request advice (ATCS Plus) and multimodal ATCS, where the calls are delivered as part of a multicomponent intervention. OBJECTIVES: To assess the effects of ATCS for preventing disease and managing long-term conditions on behavioural change, clinical, process, cognitive, patient-centred and adverse outcomes. SEARCH METHODS: We searched 10 electronic databases (the Cochrane Central Register of Controlled Trials; MEDLINE; Embase; PsycINFO; CINAHL; Global Health; WHOLIS; LILACS; Web of Science; and ASSIA); three grey literature sources (Dissertation Abstracts, Index to Theses, Australasian Digital Theses); and two trial registries (www.controlled-trials.com; www.clinicaltrials.gov) for papers published between 1980 and June 2015. SELECTION CRITERIA: Randomised, cluster- and quasi-randomised trials, interrupted time series and controlled before-and-after studies comparing ATCS interventions, with any control or another ATCS type were eligible for inclusion. Studies in all settings, for all consumers/carers, in any preventive healthcare or long term condition management role were eligible. DATA COLLECTION AND ANALYSIS: We used standard Cochrane methods to select and extract data and to appraise eligible studies. MAIN RESULTS: We included 132 trials (N = 4,669,689). Studies spanned across several clinical areas, assessing many comparisons based on evaluation of different ATCS types and variable comparison groups. Forty-one studies evaluated ATCS for delivering preventive healthcare, 84 for managing long-term conditions, and seven studies for appointment reminders. We downgraded our certainty in the evidence primarily because of the risk of bias for many outcomes. We judged the risk of bias arising from allocation processes to be low for just over half the studies and unclear for the remainder. We considered most studies to be at unclear risk of performance or detection bias due to blinding, while only 16% of studies were at low risk. We generally judged the risk of bias due to missing data and selective outcome reporting to be unclear.For preventive healthcare, ATCS (ATCS Plus, IVR, unidirectional) probably increase immunisation uptake in children (risk ratio (RR) 1.25, 95% confidence interval (CI) 1.18 to 1.32; 5 studies, N = 10,454; moderate certainty) and to a lesser extent in adolescents (RR 1.06, 95% CI 1.02 to 1.11; 2 studies, N = 5725; moderate certainty). The effects of ATCS in adults are unclear (RR 2.18, 95% CI 0.53 to 9.02; 2 studies, N = 1743; very low certainty).For screening, multimodal ATCS increase uptake of screening for breast cancer (RR 2.17, 95% CI 1.55 to 3.04; 2 studies, N = 462; high certainty) and colorectal cancer (CRC) (RR 2.19, 95% CI 1.88 to 2.55; 3 studies, N = 1013; high certainty) versus usual care. It may also increase osteoporosis screening. ATCS Plus interventions probably slightly increase cervical cancer screening (moderate certainty), but effects on osteoporosis screening are uncertain. IVR systems probably increase CRC screening at 6 months (RR 1.36, 95% CI 1.25 to 1.48; 2 studies, N = 16,915; moderate certainty) but not at 9 to 12 months, with probably little or no effect of IVR (RR 1.05, 95% CI 0.99, 1.11; 2 studies, 2599 participants; moderate certainty) or unidirectional ATCS on breast cancer screening.Appointment reminders delivered through IVR or unidirectional ATCS may improve attendance rates compared with no calls (low certainty). For long-term management, medication or laboratory test adherence provided the most general evidence across conditions (25 studies, data not combined). Multimodal ATCS versus usual care showed conflicting effects (positive and uncertain) on medication adherence. ATCS Plus probably slightly (versus control; moderate certainty) or probably (versus usual care; moderate certainty) improves medication adherence but may have little effect on adherence to tests (versus control). IVR probably slightly improves medication adherence versus control (moderate certainty). Compared with usual care, IVR probably improves test adherence and slightly increases medication adherence up to six months but has little or no effect at longer time points (moderate certainty). Unidirectional ATCS, compared with control, may have little effect or slightly improve medication adherence (low certainty). The evidence suggested little or no consistent effect of any ATCS type on clinical outcomes (blood pressure control, blood lipids, asthma control, therapeutic coverage) related to adherence, but only a small number of studies contributed clinical outcome data.The above results focus on areas with the most general findings across conditions. In condition-specific areas, the effects of ATCS varied, including by the type of ATCS intervention in use.Multimodal ATCS probably decrease both cancer pain and chronic pain as well as depression (moderate certainty), but other ATCS types were less effective. Depending on the type of intervention, ATCS may have small effects on outcomes for physical activity, weight management, alcohol consumption, and diabetes mellitus. ATCS have little or no effect on outcomes related to heart failure, hypertension, mental health or smoking cessation, and there is insufficient evidence to determine their effects for preventing alcohol/substance misuse or managing illicit drug addiction, asthma, chronic obstructive pulmonary disease, HIV/AIDS, hypercholesterolaemia, obstructive sleep apnoea, spinal cord dysfunction or psychological stress in carers.Only four trials (3%) reported adverse events, and it was unclear whether these were related to the interventions. AUTHORS' CONCLUSIONS: ATCS interventions can change patients' health behaviours, improve clinical outcomes and increase healthcare uptake with positive effects in several important areas including immunisation, screening, appointment attendance, and adherence to medications or tests. The decision to integrate ATCS interventions in routine healthcare delivery should reflect variations in the certainty of the evidence available and the size of effects across different conditions, together with the varied nature of ATCS interventions assessed. Future research should investigate both the content of ATCS interventions and the mode of delivery; users' experiences, particularly with regard to acceptability; and clarify which ATCS types are most effective and cost-effective.",
+    "official_url": "https://doi.org/10.1002/14651858.cd009921.pub2",
+    "pdf_url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD009921.pub2/pdf/full",
+    "doi": "10.1002/14651858.cd009921.pub2",
+    "arxiv_id": null,
+    "source": "OpenAlex",
+    "source_query": "missing modality informative missingness coverage-aware encoder event state reinforcement learning survey",
+    "candidate_tags": []
+  }
+]
